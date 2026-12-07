@@ -2885,7 +2885,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "neoforge-21.1.268-universal.jar",
+                                            "id":  "net.neoforged:neoforge:21.1.268:universal",
                                             "name":  "neoforge-21.1.268-universal.jar",
                                             "type":  "ForgeHosted",
                                             "artifact":  {
