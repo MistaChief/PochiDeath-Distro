@@ -3603,17 +3603,6 @@
                                                          }
                                         },
                                         {
-                                            "id":  "drippyloadingscreen-earlywindow_neoforge_3.2.0_MC_1.21.1.jar",
-                                            "name":  "drippyloadingscreen-earlywindow_neoforge_3.2.0_MC_1.21.1.jar",
-                                            "type":  "File",
-                                            "artifact":  {
-                                                             "size":  250997,
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/drippyloadingscreen-earlywindow_neoforge_3.2.0_MC_1.21.1.jar",
-                                                             "MD5":  "ee3ede2b7f353f664eb47b8e676c547d",
-                                                             "path":  "mods/drippyloadingscreen-earlywindow_neoforge_3.2.0_MC_1.21.1.jar"
-                                                         }
-                                        },
-                                        {
                                             "id":  "drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.jar",
                                             "name":  "drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.jar",
                                             "type":  "File",
@@ -3856,14 +3845,14 @@
                                                          }
                                         },
                                         {
-                                            "id":  "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
-                                            "name":  "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+                                            "id":  "iris-neoforge-1.8.12+mc1.21.1.jar",
+                                            "name":  "iris-neoforge-1.8.12+mc1.21.1.jar",
                                             "type":  "File",
                                             "artifact":  {
-                                                             "size":  2540723,
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
-                                                             "MD5":  "6b68276a6718656ec476cfac69dfe013",
-                                                             "path":  "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar"
+                                                             "size":  2438548,
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/iris-neoforge-1.8.12+mc1.21.1.jar",
+                                                             "MD5":  "6c1122aa7c2b1a4f24831e394c5b513f",
+                                                             "path":  "mods/iris-neoforge-1.8.12+mc1.21.1.jar"
                                                          }
                                         },
                                         {
