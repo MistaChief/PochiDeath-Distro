@@ -2372,18 +2372,6 @@
                                             "classpath":  false
                                         },
                                         {
-                                            "id":  "com.google.code.gson:gson:2.8.9",
-                                            "name":  "gson-2.8.9.jar",
-                                            "type":  "Library",
-                                            "artifact":  {
-                                                             "size":  258075,
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/com/google/code/gson/gson/2.8.9/gson-2.8.9.jar",
-                                                             "MD5":  "e67627f67e03301092dc7de0a2d7cef8",
-                                                             "path":  "com/google/code/gson/gson/2.8.9/gson-2.8.9.jar"
-                                                         },
-                                            "classpath":  false
-                                        },
-                                        {
                                             "id":  "com.google.errorprone:error_prone_annotations:2.18.0",
                                             "name":  "error_prone_annotations-2.18.0.jar",
                                             "type":  "Library",
