@@ -2658,28 +2658,26 @@
                                             "classpath":  false
                                         },
                                         {
-                                            "id":  "net.minecraft:client:1.21.1-20240808.144430:extra@jar.cache",
+                                            "id":  "client-1.21.1-20240808.144430-extra.jar.cache",
                                             "name":  "client-1.21.1-20240808.144430-extra.jar.cache",
-                                            "type":  "Library",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  142,
                                                              "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar.cache",
                                                              "MD5":  "ad74b9246401922ec093c3127702906b",
-                                                             "path":  "net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar.cache"
-                                                         },
-                                            "classpath":  false
+                                                             "path":  "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar.cache"
+                                                         }
                                         },
                                         {
-                                            "id":  "net.minecraft:client:1.21.1-20240808.144430:mappings@txt",
+                                            "id":  "client-1.21.1-20240808.144430-mappings.txt",
                                             "name":  "client-1.21.1-20240808.144430-mappings.txt",
-                                            "type":  "Library",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  9598610,
                                                              "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-mappings.txt",
                                                              "MD5":  "ea40af7f628e9e39334b5c4fb0f031d0",
-                                                             "path":  "net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-mappings.txt"
-                                                         },
-                                            "classpath":  false
+                                                             "path":  "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-mappings.txt"
+                                                         }
                                         },
                                         {
                                             "id":  "net.minecraft:client:1.21.1-20240808.144430:slim",
@@ -2694,16 +2692,15 @@
                                             "classpath":  false
                                         },
                                         {
-                                            "id":  "net.minecraft:client:1.21.1-20240808.144430:slim@jar.cache",
+                                            "id":  "client-1.21.1-20240808.144430-slim.jar.cache",
                                             "name":  "client-1.21.1-20240808.144430-slim.jar.cache",
-                                            "type":  "Library",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  142,
                                                              "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-slim.jar.cache",
                                                              "MD5":  "8555d342556483dae811436ad97fe544",
-                                                             "path":  "net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-slim.jar.cache"
-                                                         },
-                                            "classpath":  false
+                                                             "path":  "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-slim.jar.cache"
+                                                         }
                                         },
                                         {
                                             "id":  "net.minecraft:client:1.21.1-20240808.144430:srg",
@@ -2957,40 +2954,37 @@
                                                            ]
                                         },
                                         {
-                                            "id":  "net.neoforged:neoform:1.21.1-20240808.144430:mappings-merged@txt",
+                                            "id":  "neoform-1.21.1-20240808.144430-mappings-merged.txt",
                                             "name":  "neoform-1.21.1-20240808.144430-mappings-merged.txt",
-                                            "type":  "Library",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  5636727,
                                                              "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings-merged.txt",
                                                              "MD5":  "5568c0b98efacb78ea16c649feb100c7",
-                                                             "path":  "net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings-merged.txt"
-                                                         },
-                                            "classpath":  false
+                                                             "path":  "libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings-merged.txt"
+                                                         }
                                         },
                                         {
-                                            "id":  "net.neoforged:neoform:1.21.1-20240808.144430:mappings@txt",
+                                            "id":  "neoform-1.21.1-20240808.144430-mappings.txt",
                                             "name":  "neoform-1.21.1-20240808.144430-mappings.txt",
-                                            "type":  "Library",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  5601343,
                                                              "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings.txt",
                                                              "MD5":  "a74fdef5f9e56d66ea2999fa3e106cbb",
-                                                             "path":  "net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings.txt"
-                                                         },
-                                            "classpath":  false
+                                                             "path":  "libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings.txt"
+                                                         }
                                         },
                                         {
-                                            "id":  "net.neoforged:neoform:1.21.1-20240808.144430@zip",
+                                            "id":  "neoform-1.21.1-20240808.144430.zip",
                                             "name":  "neoform-1.21.1-20240808.144430.zip",
-                                            "type":  "Library",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  1683830,
                                                              "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430.zip",
                                                              "MD5":  "3f43262b8c492966bd170e4b78f313fe",
-                                                             "path":  "net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430.zip"
-                                                         },
-                                            "classpath":  false
+                                                             "path":  "libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430.zip"
+                                                         }
                                         },
                                         {
                                             "id":  "net.neoforged:srgutils:1.0.0",
