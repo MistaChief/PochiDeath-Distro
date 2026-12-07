@@ -1,0 +1,9 @@
+#Darken the Overworld sky gradually and reveal an original star field with faint distant galaxies during ascent. Ad Astra planets and orbit dimensions keep their own sky and fog rendering.
+space_sky = true
+#Above the Moon's build height, blend its sky backdrop into black to remove Ad Astra's horizontal grey/black seam. Does not change stars, block lighting, terrain or orbit skies.
+moon_horizon_fix = true
+#Play a very quiet, fading Minecraft ambient rumble during ascent. Respects the Ambient sound slider.
+ambient_sound = true
+# Default: 0.045
+# Range: 0.0 ~ 0.25
+ambient_volume = 0.045

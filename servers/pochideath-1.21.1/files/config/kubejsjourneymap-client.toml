@@ -1,0 +1,3 @@
+#The KubeJS stage a player must have before JourneyMap (fullscreen map, menus and minimap) becomes usable.
+#Leave empty to disable gating entirely.
+kubejsjourneymap = "journeymap"

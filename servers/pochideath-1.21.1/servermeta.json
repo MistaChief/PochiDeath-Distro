@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "version": "2.1.0",
+    "name": "PochiDeath 2.1",
+    "description": "Modpack oficial del evento PochiDeath",
+    "address": "pochideath.ddns.net:25595",
+    "mainServer": true,
+    "autoconnect": true
+  },
+  "untrackedFiles": []
+}

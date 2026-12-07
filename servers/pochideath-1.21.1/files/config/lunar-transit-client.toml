@@ -1,0 +1,10 @@
+#Show the ascent meter when the server offers Lunar Transit HUD data.
+ascent_meter = true
+#Move the meter right by this many GUI pixels.
+# Default: 0
+# Range: -10000 ~ 10000
+horizontal_offset = 0
+#Move the meter down by this many GUI pixels.
+# Default: 0
+# Range: -10000 ~ 10000
+vertical_offset = 0

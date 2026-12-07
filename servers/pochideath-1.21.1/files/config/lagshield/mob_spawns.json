@@ -1,0 +1,1578 @@
+{
+  "argentum:bala": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "argentum:chair_entity": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "argentum:chorro": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "argentum:dado": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "argentum:hornero": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "argentum:pelota": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "argentum:pelota_basquet": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "argentum:tero": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "argentum:zorro_gris": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "casinodeco:sofa_seat": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:arch_grey": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:astro_miner": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:bubble": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:buggy": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:burrower_body": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:caloris_sentinel": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:cargo_rocket": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:cloud_diver": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:cloud_ray": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:comet_cube": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:creeper_boss": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:curiosity_rover": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:dusk_skitter": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:entry_pod": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:evolved_creeper": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:evolved_enderman": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:evolved_evoker": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:evolved_pillager": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:evolved_skeleton": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:evolved_skeleton_boss": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:evolved_spider": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:evolved_vindicator": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:evolved_witch": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:evolved_zombie": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:falling_meteor": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:gazer": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:grey": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:lander": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:landing_balloons": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:lava_bomb": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:lunar_burrower": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:magma_eel": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:moon_villager": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:oli_grub": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:parachest": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:rocket": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:rumbler": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:salvage_drone": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:spider_boss": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:spider_egg": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:spider_venom": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:spiderling": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:static_jelly": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:stormheart_leviathan": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "galacticraft:throwable_meteor_chunk": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "galacticraft:venus_entry_pod": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:allay": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:area_effect_cloud": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:armadillo": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:armor_stand": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:arrow": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:axolotl": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 5,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:bat": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 15,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:bee": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:blaze": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:block_display": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:boat": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:bogged": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:breeze": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:breeze_wind_charge": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:camel": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:cat": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:cave_spider": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:chest_boat": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:chest_minecart": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:chicken": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:cod": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 20,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:command_block_minecart": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:cow": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:creeper": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:dolphin": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 5,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:donkey": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:dragon_fireball": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:drowned": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:egg": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:elder_guardian": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:end_crystal": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:ender_dragon": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:ender_pearl": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:enderman": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:endermite": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:evoker": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:evoker_fangs": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:experience_bottle": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:experience_orb": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:eye_of_ender": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:falling_block": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:fireball": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:firework_rocket": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:fishing_bobber": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:fox": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:frog": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:furnace_minecart": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:ghast": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:giant": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:glow_item_frame": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:glow_squid": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 5,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:goat": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:guardian": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:hoglin": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:hopper_minecart": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:horse": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:husk": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:illusioner": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:interaction": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:iron_golem": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:item": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:item_display": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:item_frame": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:leash_knot": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:lightning_bolt": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:llama": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:llama_spit": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:magma_cube": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:marker": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:minecart": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:mooshroom": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:mule": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:ocelot": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:ominous_item_spawner": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:painting": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:panda": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:parrot": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:phantom": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:pig": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:piglin": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:piglin_brute": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:pillager": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:player": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:polar_bear": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:potion": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:pufferfish": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 20,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:rabbit": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:ravager": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:salmon": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 20,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:sheep": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:shulker": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:shulker_bullet": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:silverfish": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:skeleton": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:skeleton_horse": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:slime": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:small_fireball": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:sniffer": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:snow_golem": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:snowball": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:spawner_minecart": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:spectral_arrow": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:spider": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:squid": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 5,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:stray": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:strider": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:tadpole": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:text_display": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:tnt": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:tnt_minecart": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:trader_llama": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:trident": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:tropical_fish": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 20,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:turtle": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:vex": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:villager": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:vindicator": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:wandering_trader": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:warden": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:wind_charge": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:witch": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:wither": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:wither_skeleton": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:wither_skull": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "minecraft:wolf": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:zoglin": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:zombie": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:zombie_horse": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 10,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:zombie_villager": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "minecraft:zombified_piglin": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "pochideath:c_27": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "pochideath:charger_2": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "pochideath:cor": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "pochideath:corrupted_zombie": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "pochideath:corrupter": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "pochideath:fulguex": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "pochideath:grunter": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "pochideath:herobrine": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "pochideath:shellback": {
+    "enabled": true,
+    "spawn_weight": 100,
+    "mob_cap": 70,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Auto-generated. Edit values as needed."
+  },
+  "roulettecasino:casino_seat": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  },
+  "sophisticatedbackpacks:everlasting_backpack_item": {
+    "enabled": true,
+    "spawn_weight": 0,
+    "mob_cap": 0,
+    "group_size_min": 1,
+    "group_size_max": -1,
+    "notes": "Non-spawnable entity (misc). LagShield ignores this entry."
+  }
+}

@@ -1,0 +1,273 @@
+[General]
+	#Master switch. False = LagShield does nothing.
+	masterSwitch = true
+	#ADAPTIVE | OFF | AGGRESSIVE | NORMAL | ECO
+	operatingMode = "ADAPTIVE"
+	#Broadcast cleaner warnings to chat.
+	broadcastMessages = true
+
+	[AdaptiveSystem.FanCurve]
+		#Fan curve points: "tps:stress" (tps 0-20, stress 0-100).
+		#Interpolated linearly between points — like Fan Control software.
+		#Add/remove points freely. Minimum 2 points required.
+		#
+		#Preset examples:
+		#  Balanced (default):
+		#    ["20:0", "18:5", "16:25", "14:55", "12:80", "10:90", "8:100"]
+		#  Zero-idle (silent until TPS < 17):
+		#    ["20:0", "17:0", "14:35", "11:75", "8:100"]
+		#  Aggressive (reacts early, strong curve):
+		#    ["20:0", "19:15", "17:50", "15:85", "12:100", "8:100"]
+		#  Linear (smooth ramp from 20 to 8 TPS):
+		#    ["20:0", "8:100"]
+		stressCurvePoints = ["20:0", "18:5", "16:25", "14:55", "12:80", "10:90", "8:100"]
+		#Seconds stress holds before it starts recovering.
+		#Prevents rapid oscillation. Default: 4 s.
+		# Default: 4
+		# Range: 0 ~ 30
+		hysteresisSeconds = 4
+		#How fast stress rises per second (fraction of 1.0).
+		#0.08 = ~12 s from 0% to 100%. Higher = more reactive.
+		# Default: 0.08
+		# Range: 0.01 ~ 1.0
+		stressRiseSpeed = 0.08
+		#How fast stress falls per second when TPS recovers.
+		#Keep slower than rise to avoid flapping.
+		#0.03 = ~33 s from 100% to 0%.
+		# Default: 0.03
+		# Range: 0.005 ~ 1.0
+		stressFallSpeed = 0.03
+
+	[AdaptiveSystem.FeatureKillSwitches]
+		#Below this TPS, all redstone updates are suspended.
+		#Acts as an instant panic point, independent of the stress ramp.
+		# Default: 11.0
+		# Range: 1.0 ~ 20.0
+		redstoneCutoffTPS = 11.0
+		#Below this TPS, falling block physics are suspended.
+		# Default: 13.0
+		# Range: 1.0 ~ 20.0
+		physicsCutoffTPS = 13.0
+		#Below this TPS, explosions are suppressed.
+		# Default: 12.0
+		# Range: 1.0 ~ 20.0
+		explosionCutoffTPS = 12.0
+
+	[AdaptiveSystem.Triggers]
+		#false (default) = accelerate stress rise if lag OR high players
+		#true = only accelerate if lag AND high players
+		requireBothConditions = false
+		#Use high MSPT as a stress-rise accelerator.
+		triggerByMspt = true
+		#MSPT above which the accelerator fires.
+		# Default: 47.0
+		# Range: 20.0 ~ 1000.0
+		thresholdMSPT = 47.0
+		#Use high player count as a stress-rise accelerator.
+		triggerByPlayers = true
+		#Player count at which the accelerator fires.
+		# Default: 20
+		# Range: 1 ~ 1000
+		playerThreshold = 20
+
+	[AdaptiveSystem.DynamicValues]
+		#AI radius at low stress.
+		# Default: 32.0
+		# Range: 8.0 ~ 128.0
+		aiRadiusNormal = 32.0
+		#AI radius at high stress.
+		# Default: 12.0
+		# Range: 2.0 ~ 64.0
+		aiRadiusLag = 12.0
+		#Mob cap per chunk at low stress.
+		# Default: 70
+		# Range: 10 ~ 500
+		mobLimitNormal = 70
+		#Mob cap per chunk at high stress.
+		# Default: 25
+		# Range: 1 ~ 200
+		mobLimitLag = 25
+		#AI radius in OFF mode.
+		# Default: 24.0
+		# Range: 5.0 ~ 128.0
+		aiRadiusStatic = 24.0
+		#Mob cap per chunk in OFF mode.
+		# Default: 50
+		# Range: 10 ~ 500
+		mobLimitStatic = 50
+
+[AsyncSystem]
+	#Master switch for async AI/density.
+	#Disable if you get crashes on Arclight/Mohist.
+	#Performance note: the snapshot interval auto-scales with stress
+	#so at idle the main thread overhead is near zero.
+	enabled = true
+	#Async: freeze distant mob AI based on player proximity.
+	aiCulling = true
+	#Async: build a per-chunk mob density cache.
+	densityAnalysis = true
+
+[SmartAI]
+	#Synchronous AI freezer. Used when asyncSystemEnabled=false.
+	enabled = true
+	#Seconds a mob stays active after being hit.
+	# Default: 10
+	# Range: 1 ~ 60
+	hurtDurationSeconds = 10
+
+[WorldCleaner]
+	#Enables the timed item cleaner.
+	enabled = true
+	#Interval in minutes.
+	# Default: 15
+	# Range: 1 ~ 120
+	intervalMinutes = 15
+	#Only remove items older than this many seconds.
+	# Default: 60
+	# Range: 0 ~ 3600
+	minItemAgeSeconds = 60
+	#Seconds before clean to show action-bar warning.
+	warningSeconds = [600, 300, 60, 30, 10, 5, 4, 3, 2, 1]
+	#Item IDs never removed by the cleaner.
+	blacklist = ["minecraft:diamond", "minecraft:nether_star", "minecraft:beacon"]
+
+[XpMerger]
+	#Merges nearby XP orbs (Clumps-style).
+	enabled = true
+	#Merge radius in blocks.
+	# Default: 3.0
+	# Range: 0.5 ~ 10.0
+	mergeRadius = 3.0
+	#Ticks between per-orb merge checks.
+	# Default: 10
+	# Range: 1 ~ 100
+	checkIntervalTicks = 10
+
+[EntityLimiter]
+	#Synchronous spawn limiter (used when async density is off).
+	enabled = true
+	#Base mob cap per chunk (scales down with stress).
+	# Default: 50
+	# Range: 10 ~ 500
+	maxMobsPerChunk = 50
+	#Entities excluded from the per-chunk count.
+	whitelist = ["minecraft:villager", "minecraft:armor_stand", "minecraft:boat", "minecraft:minecart"]
+	#Entities NEVER frozen, removed, or limited by any LagShield system.
+	#Villagers are here by default to prevent the 'frozen villager' bug.
+	vipList = ["minecraft:villager", "minecraft:wandering_trader", "minecraft:wither", "minecraft:ender_dragon", "corpse:corpse"]
+
+[ProjectileOptimizer]
+	#Remove grounded vanilla arrows faster than vanilla.
+	#Only affects Arrow and SpectralArrow — mod arrows are excluded
+	#to avoid the Arclight 'Invalid weapon' crash.
+	enabled = true
+	#Seconds until a grounded arrow is removed.
+	# Default: 20
+	# Range: 1 ~ 300
+	despawnTimeSeconds = 20
+
+[FallingBlockLimiter]
+	#Prevents sand/gravel lag machines.
+	enabled = true
+	#Max simultaneously falling blocks per chunk.
+	# Default: 30
+	# Range: 1 ~ 200
+	maxPerChunk = 30
+
+[SpeedLimiter]
+	#Caps horizontal player speed to prevent rapid chunk loading.
+	enabled = true
+	#Max speed at 0–30% stress.
+	# Default: 1.8
+	# Range: 0.5 ~ 10.0
+	limitRelaxed = 1.8
+	#Max speed at 30–70% stress.
+	# Default: 1.2
+	# Range: 0.5 ~ 10.0
+	limitModerate = 1.2
+	#Max speed at 70–100% stress.
+	# Default: 0.6
+	# Range: 0.1 ~ 5.0
+	limitStrict = 0.6
+	#Fraction of speed kept when limit is exceeded (0.6 = 60%).
+	# Default: 0.6
+	# Range: 0.1 ~ 0.9
+	damping = 0.6
+
+[SmartClear]
+	#Remove ground items on /lagshield forceclean.
+	removeItems = true
+	#Remove XP orbs on /lagshield forceclean.
+	removeXp = true
+	#Mobs never removed by forceclean.
+	mobWhitelist = ["minecraft:iron_golem", "minecraft:wandering_trader", "minecraft:allay", "minecraft:cat", "minecraft:chicken", "minecraft:cow", "minecraft:horse", "minecraft:sheep", "minecraft:pig", "minecraft:rabbit", "minecraft:turtle"]
+	#Mobs ALWAYS removed by forceclean (overrides all protections).
+	mobBlacklist = []
+	#Protect name-tagged mobs.
+	protectNamedMobs = true
+	#Protect tamed animals.
+	protectTamedMobs = true
+	#Protect villagers.
+	protectVillagers = true
+
+[RedstoneLimiter]
+	#When TPS drops below redstoneCutoffTPS, all redstone updates are suspended.
+	enabled = true
+
+[ExplosionOptimizer]
+	#Enables explosion optimizations.
+	enabled = true
+	#Removes primed TNT from explosion affected-entity lists.
+	preventChainReaction = true
+
+[VehicleMotionReducer]
+	#Caps vehicle horizontal speed.
+	enabled = true
+	#Squared speed threshold.
+	# Default: 0.3
+	# Range: 0.01 ~ 10.0
+	speedLimitSquared = 0.3
+	#Multiplier applied when limit is exceeded.
+	# Default: 0.7
+	# Range: 0.1 ~ 1.0
+	dampingMultiplier = 0.7
+
+[SimpleMobAiReducer]
+	#Removes Breed/Tempt/Panic goals from mobs at spawn.
+	enabled = true
+
+[MobSpawnController]
+	#Master switch for the per-mob spawn control system.
+	#When enabled, mob_spawns.json drives enabled/weight/cap/group_size per entity.
+	#Disabled by default because most servers use InControl or a similar
+	#spawn-rule mod for their mob caps. Enable only if you want LagShield
+	#to own mob spawning via mob_spawns.json.
+	enabled = false
+
+[TickRateController]
+	#Throttles idle BLOCK ENTITIES only (chests, furnaces, hoppers, etc.).
+	#Never touches mobs — mob AI is handled separately by the AsyncSystem.
+	#Driven by the AdaptiveSystem fan curve: while the server is healthy no
+	#block entity is throttled; as stress rises, idle BEs slow to 1/4 then
+	#1/20 speed. BEs near players, recently active, or interacted with tick
+	#at full speed. Blacklisted types are never throttled.
+	#Requires masterSwitch = true.
+	enabled = true
+	#Ticks of inactivity before 1/4 speed kicks in. Default: 100 = 5 seconds.
+	# Default: 100
+	# Range: 20 ~ 1200
+	beIdleSlowThreshold = 100
+	#Ticks of inactivity before 1/20 speed kicks in. Default: 300 = 15 seconds.
+	# Default: 300
+	# Range: 60 ~ 6000
+	beIdleVerySlowThreshold = 300
+	#BEs within this radius of any player always tick at full speed.
+	# Default: 48.0
+	# Range: 8.0 ~ 128.0
+	beActivePlayerRange = 48.0
+	#How often (ticks) the async scanner recalculates skip intervals. Default: 100 = 5 s.
+	# Default: 100
+	# Range: 20 ~ 400
+	beScanIntervalTicks = 100
+	#Block entity types never throttled. Use registry IDs.
+	beBlacklist = ["minecraft:mob_spawner", "minecraft:trial_spawner", "minecraft:beacon", "minecraft:conduit", "minecraft:end_gateway", "minecraft:end_portal"]

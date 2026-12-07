@@ -1,0 +1,7 @@
+#Mon Dec 07 04:03:45 ART 2026
+LPV_CLOUDY_FOG=true
+SHADOW_ENTITIES=true
+VL_SAMPLES=12
+VOXEL_VOLUME_SIZE=256
+shadowDistance=512.0
+shadowMapResolution=4096
