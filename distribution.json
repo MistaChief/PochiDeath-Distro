@@ -1103,28 +1103,6 @@
                                                          }
                                         },
                                         {
-                                            "id":  "iris-excluded.json",
-                                            "name":  "iris-excluded.json",
-                                            "type":  "File",
-                                            "artifact":  {
-                                                             "size":  31,
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/iris-excluded.json",
-                                                             "MD5":  "670592b1394f12ab96d8432f14ac8dd9",
-                                                             "path":  "config/iris-excluded.json"
-                                                         }
-                                        },
-                                        {
-                                            "id":  "iris.properties",
-                                            "name":  "iris.properties",
-                                            "type":  "File",
-                                            "artifact":  {
-                                                             "size":  302,
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/iris.properties",
-                                                             "MD5":  "18c96c13669b37812f0413209f4e227c",
-                                                             "path":  "config/iris.properties"
-                                                         }
-                                        },
-                                        {
                                             "id":  "itemblacklist.properties.toml",
                                             "name":  "itemblacklist.properties.toml",
                                             "type":  "File",
@@ -3842,17 +3820,6 @@
                                                              "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/incontrol-1.21-10.3.1.jar",
                                                              "MD5":  "ae7f48ce8d6a03ebd52c98ef572770d6",
                                                              "path":  "mods/incontrol-1.21-10.3.1.jar"
-                                                         }
-                                        },
-                                        {
-                                            "id":  "iris-neoforge-1.8.12+mc1.21.1.jar",
-                                            "name":  "iris-neoforge-1.8.12+mc1.21.1.jar",
-                                            "type":  "File",
-                                            "artifact":  {
-                                                             "size":  2438548,
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/iris-neoforge-1.8.12+mc1.21.1.jar",
-                                                             "MD5":  "6c1122aa7c2b1a4f24831e394c5b513f",
-                                                             "path":  "mods/iris-neoforge-1.8.12+mc1.21.1.jar"
                                                          }
                                         },
                                         {
