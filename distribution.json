@@ -2885,17 +2885,6 @@
           }
         },
         {
-          "id": "neoforge-21.1.268-universal.jar",
-          "name": "neoforge-21.1.268-universal.jar",
-          "type": "File",
-          "artifact": {
-            "size": 3565563,
-            "url": "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-universal.jar",
-            "MD5": "1895580c2834baf083b5c6b3e8296ff6",
-            "path": "libraries/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-universal.jar"
-          }
-        },
-        {
           "id": "neoform-1.21.1-20240808.144430-mappings-merged.txt",
           "name": "neoform-1.21.1-20240808.144430-mappings-merged.txt",
           "type": "File",
@@ -4457,7 +4446,7 @@
           },
           "subModules": [
             {
-              "id": "net.neoforged:neoforge:21.1.268-version-manifest",
+              "id": "neoforge-21.1.268",
               "name": "NeoForge Version Manifest",
               "type": "VersionManifest",
               "artifact": {
