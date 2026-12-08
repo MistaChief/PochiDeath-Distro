@@ -4450,6 +4450,11 @@
           "id": "net.neoforged:neoforge:21.1.268",
           "name": "NeoForge",
           "type": "ForgeHosted",
+          "artifact": {
+            "size": 3565563,
+            "MD5": "1895580c2834baf083b5c6b3e8296ff6",
+            "url": "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-universal.jar"
+          },
           "subModules": [
             {
               "id": "net.neoforged:neoforge:21.1.268-version-manifest",
