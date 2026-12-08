@@ -3501,17 +3501,6 @@
           }
         },
         {
-          "id": "CustomSkinLoader_Universal-15.1.jar",
-          "name": "CustomSkinLoader_Universal-15.1.jar",
-          "type": "File",
-          "artifact": {
-            "size": 222917,
-            "url": "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/CustomSkinLoader_Universal-15.1.jar",
-            "MD5": "6d417b41f644d30b9b42b117087c68c5",
-            "path": "mods/CustomSkinLoader_Universal-15.1.jar"
-          }
-        },
-        {
           "id": "dedsafio4remake-1.0.0+1.21.1-neoforge.jar",
           "name": "dedsafio4remake-1.0.0+1.21.1-neoforge.jar",
           "type": "File",
@@ -4246,6 +4235,17 @@
             "url": "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
             "MD5": "76f99ddc2ea92e8c67f6338ee922d6a0",
             "path": "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
+          }
+        },
+        {
+          "id": "skinrestorer-2.11.1-1.21-neoforge.jar",
+          "name": "skinrestorer-2.11.1-1.21-neoforge.jar",
+          "type": "File",
+          "artifact": {
+            "size": 286154,
+            "url": "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/skinrestorer-2.11.1-1.21-neoforge.jar",
+            "MD5": "17f313c8384ab67a2090199bf1a5deed",
+            "path": "mods/skinrestorer-2.11.1-1.21-neoforge.jar"
           }
         },
         {
