@@ -4447,15 +4447,15 @@
           }
         },
         {
-		  "id": "net.neoforged:neoforge:21.1.268",
-		  "name": "NeoForge",
-		  "type": "ForgeHosted",
-		  "artifact": {
-			"size": 21253,
-			"MD5": "EL_MD5_DE_TU_NEOFORGE_JSON",
-			"url": "LA_URL_DE_TU_NEOFORGE_21.1.268.JSON"
-		  }
-		},
+          "id": "net.neoforged:neoforge:21.1.268",
+          "name": "NeoForge",
+          "type": "ForgeHosted",
+          "artifact": {
+            "size": 21253,
+            "MD5": "6ab74794a23851f18356c32ccb04c242",
+            "url": "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/neoforge-21.1.268.json"
+          }
+        },
         {
           "id": "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
           "name": "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
