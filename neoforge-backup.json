@@ -489,17 +489,6 @@
                                         }
                        },
                        {
-                           "id":  "net.neoforged:neoforge:21.1.268:client",
-                           "name":  "NeoForge Patched (client)",
-                           "type":  "Library",
-                           "artifact":  {
-                                            "size":  5698522,
-                                            "MD5":  "94c236045f4bfb20e076dc471de0d873",
-                                            "url":  "https://mistachief.github.io/PochiDeath-Distro/repo/lib/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-client.jar"
-                                        },
-                           "classpath":  true
-                       },
-                       {
                            "id":  "net.minecraft:client:1.21.1-20240808.144430:srg",
                            "name":  "NeoForge Patched (srg)",
                            "type":  "Library",
@@ -518,17 +507,6 @@
                                             "MD5":  "973b9700852b66bb7b74df75b0113db2",
                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/repo/lib/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar"
                                         }
-                       },
-                       {
-                           "id":  "net.neoforged:neoforge:21.1.268:universal",
-                           "name":  "NeoForge (universal)",
-                           "type":  "Library",
-                           "artifact":  {
-                                            "size":  3565563,
-                                            "MD5":  "1895580c2834baf083b5c6b3e8296ff6",
-                                            "url":  "https://mistachief.github.io/PochiDeath-Distro/repo/lib/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-universal.jar"
-                                        },
-                           "classpath":  false
                        }
                    ]
 }
