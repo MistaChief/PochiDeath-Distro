@@ -36,11 +36,23 @@
                                                                {
                                                                    "id":  "net.neoforged:neoforge:21.1.268:client",
                                                                    "name":  "NeoForge Client",
-                                                                   "type":  "Library",
+                                                                   "type":  "File",
                                                                    "artifact":  {
                                                                                     "size":  5698522,
                                                                                     "MD5":  "94c236045f4bfb20e076dc471de0d873",
-                                                                                    "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-client.jar"
+                                                                                    "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-client.jar",
+                                                                                    "path":  "libraries/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-client.jar"
+                                                                                }
+                                                               },
+                                                               {
+                                                                   "id":  "net.neoforged:neoforge:21.1.268:universal",
+                                                                   "name":  "NeoForge Universal",
+                                                                   "type":  "File",
+                                                                   "artifact":  {
+                                                                                    "size":  3565563,
+                                                                                    "MD5":  "1895580c2834baf083b5c6b3e8296ff6",
+                                                                                    "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-universal.jar",
+                                                                                    "path":  "libraries/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-universal.jar"
                                                                                 }
                                                                }
                                                            ]
