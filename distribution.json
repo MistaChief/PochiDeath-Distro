@@ -54,6 +54,28 @@
                                                                                     "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-universal.jar",
                                                                                     "path":  "libraries/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-universal.jar"
                                                                                 }
+                                                               },
+                                                               {
+                                                                   "id":  "net.minecraft:client:1.21.1-20240808.144430:srg",
+                                                                   "name":  "Minecraft Client (srg)",
+                                                                   "type":  "File",
+                                                                   "artifact":  {
+                                                                                    "size":  18725656,
+                                                                                    "MD5":  "24d790d385dff0146020f1875b969e52",
+                                                                                    "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar",
+                                                                                    "path":  "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar"
+                                                                                }
+                                                               },
+                                                               {
+                                                                   "id":  "net.minecraft:client:1.21.1-20240808.144430:extra",
+                                                                   "name":  "Minecraft Client (extra)",
+                                                                   "type":  "File",
+                                                                   "artifact":  {
+                                                                                    "size":  12372293,
+                                                                                    "MD5":  "973b9700852b66bb7b74df75b0113db2",
+                                                                                    "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar",
+                                                                                    "path":  "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar"
+                                                                                }
                                                                }
                                                            ]
                                         },
