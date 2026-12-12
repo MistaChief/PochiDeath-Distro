@@ -3934,7 +3934,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "adaptive_performance_tweaks-neoforge-1.21.1-12.10.0",
+                                            "id":  "curse.maven:adaptive_performance_tweaks-neoforge-1.21.1-12.10.0:1.0.0",
                                             "name":  "adaptive_performance_tweaks-neoforge-1.21.1-12.10.0",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -3944,7 +3944,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "AI-Improvements-1.21-0.5.3",
+                                            "id":  "curse.maven:AI-Improvements-1.21-0.5.3:1.0.0",
                                             "name":  "AI-Improvements-1.21-0.5.3",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -3954,7 +3954,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "alltheleaks-1.1.16-1.21.1-neoforge",
+                                            "id":  "curse.maven:alltheleaks-1.1.16-1.21.1-neoforge:1.0.0",
                                             "name":  "alltheleaks-1.1.16-1.21.1-neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -3964,7 +3964,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "appleskin-neoforge-mc1.21-3.0.9",
+                                            "id":  "curse.maven:appleskin-neoforge-mc1.21-3.0.9:1.0.0",
                                             "name":  "appleskin-neoforge-mc1.21-3.0.9",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -3974,7 +3974,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "architectury-13.0.12-neoforge",
+                                            "id":  "curse.maven:architectury-13.0.12-neoforge:1.0.0",
                                             "name":  "architectury-13.0.12-neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -3984,7 +3984,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "badmobs-neoforge-1.21.1-21.1.1",
+                                            "id":  "curse.maven:badmobs-neoforge-1.21.1-21.1.1:1.0.0",
                                             "name":  "badmobs-neoforge-1.21.1-21.1.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -3994,7 +3994,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "BadOptimizations-3.0.1-1.20.6-1.21.8",
+                                            "id":  "curse.maven:BadOptimizations-3.0.1-1.20.6-1.21.8:1.0.0",
                                             "name":  "BadOptimizations-3.0.1-1.20.6-1.21.8",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4004,7 +4004,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "badpackets-neo-0.8.2",
+                                            "id":  "curse.maven:badpackets-neo-0.8.2:1.0.0",
                                             "name":  "badpackets-neo-0.8.2",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4014,7 +4014,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "balm-neoforge-1.21.1-21.0.68",
+                                            "id":  "curse.maven:balm-neoforge-1.21.1-21.0.68:1.0.0",
                                             "name":  "balm-neoforge-1.21.1-21.0.68",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4024,17 +4024,17 @@
                                                          }
                                         },
                                         {
-                                            "id":  "Better Item Despawn - Neoforge-1.21.1-1.1.0",
+                                            "id":  "curse.maven:Better Item Despawn - Neoforge-1.21.1-1.1.0:1.0.0",
                                             "name":  "Better Item Despawn - Neoforge-1.21.1-1.1.0",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  29011,
                                                              "MD5":  "0017dc50c261c8bbab799a4df645cf9e",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Better Item Despawn - Neoforge-1.21.1-1.1.0.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Better%20Item%20Despawn%20-%20Neoforge-1.21.1-1.1.0.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "better-advanced-tooltips-2101.1.0-build.5",
+                                            "id":  "curse.maven:better-advanced-tooltips-2101.1.0-build.5:1.0.0",
                                             "name":  "better-advanced-tooltips-2101.1.0-build.5",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4044,7 +4044,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "better-compatability-checker-neoforge-21.1.8",
+                                            "id":  "curse.maven:better-compatability-checker-neoforge-21.1.8:1.0.0",
                                             "name":  "better-compatability-checker-neoforge-21.1.8",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4054,7 +4054,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "betterfpsdist-1.21.1-6.1",
+                                            "id":  "curse.maven:betterfpsdist-1.21.1-6.1:1.0.0",
                                             "name":  "betterfpsdist-1.21.1-6.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4064,7 +4064,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "bookshelf-neoforge-1.21.1-21.1.81",
+                                            "id":  "curse.maven:bookshelf-neoforge-1.21.1-21.1.81:1.0.0",
                                             "name":  "bookshelf-neoforge-1.21.1-21.1.81",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4074,17 +4074,17 @@
                                                          }
                                         },
                                         {
-                                            "id":  "chunkloadingprofiler-1.21.1+0.0.6",
+                                            "id":  "curse.maven:chunkloadingprofiler-1.21.1+0.0.6:1.0.0",
                                             "name":  "chunkloadingprofiler-1.21.1+0.0.6",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  31736,
                                                              "MD5":  "c144747240567f835e5df48f2fa8a81e",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/chunkloadingprofiler-1.21.1+0.0.6.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/chunkloadingprofiler-1.21.1%2B0.0.6.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "Chunky-NeoForge-1.4.23",
+                                            "id":  "curse.maven:Chunky-NeoForge-1.4.23:1.0.0",
                                             "name":  "Chunky-NeoForge-1.4.23",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4094,7 +4094,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "citresewn-neoforge-1.21.1-0",
+                                            "id":  "curse.maven:citresewn-neoforge-1.21.1-0:1.0.0",
                                             "name":  "citresewn-neoforge-1.21.1-0",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4104,7 +4104,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "cloth-config-15.0.140-neoforge",
+                                            "id":  "curse.maven:cloth-config-15.0.140-neoforge:1.0.0",
                                             "name":  "cloth-config-15.0.140-neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4114,7 +4114,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "Clumps-neoforge-1.21.1-19.0.0.1",
+                                            "id":  "curse.maven:Clumps-neoforge-1.21.1-19.0.0.1:1.0.0",
                                             "name":  "Clumps-neoforge-1.21.1-19.0.0.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4124,7 +4124,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "collective-1.21.1-8.88",
+                                            "id":  "curse.maven:collective-1.21.1-8.88:1.0.0",
                                             "name":  "collective-1.21.1-8.88",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4134,7 +4134,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "common-storage-lib-neoforge-1.21.1-0.0.10",
+                                            "id":  "curse.maven:common-storage-lib-neoforge-1.21.1-0.0.10:1.0.0",
                                             "name":  "common-storage-lib-neoforge-1.21.1-0.0.10",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4144,7 +4144,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "connectedglass-1.1.14-neoforge-mc1.21",
+                                            "id":  "curse.maven:connectedglass-1.1.14-neoforge-mc1.21:1.0.0",
                                             "name":  "connectedglass-1.1.14-neoforge-mc1.21",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4154,7 +4154,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "Controlling-neoforge-1.21.1-19.0.7",
+                                            "id":  "curse.maven:Controlling-neoforge-1.21.1-19.0.7:1.0.0",
                                             "name":  "Controlling-neoforge-1.21.1-19.0.7",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4164,7 +4164,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "coroutil-neoforge-1.21.0-1.3.9",
+                                            "id":  "curse.maven:coroutil-neoforge-1.21.0-1.3.9:1.0.0",
                                             "name":  "coroutil-neoforge-1.21.0-1.3.9",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4174,7 +4174,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12",
+                                            "id":  "curse.maven:CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12:1.0.0",
                                             "name":  "CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4184,7 +4184,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "cupboard-1.21.1-4.2",
+                                            "id":  "curse.maven:cupboard-1.21.1-4.2:1.0.0",
                                             "name":  "cupboard-1.21.1-4.2",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4194,7 +4194,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "curios-neoforge-9.6.1-1.21.1",
+                                            "id":  "curse.maven:curios-neoforge-9.6.1-1.21.1:1.0.0",
                                             "name":  "curios-neoforge-9.6.1-1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4204,17 +4204,17 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dedsafio4remake-1.0.0+1.21.1-neoforge",
+                                            "id":  "curse.maven:dedsafio4remake-1.0.0+1.21.1-neoforge:1.0.0",
                                             "name":  "dedsafio4remake-1.0.0+1.21.1-neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  24302,
                                                              "MD5":  "43524b43add89c2a9120e807d8e7292c",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/dedsafio4remake-1.0.0+1.21.1-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/dedsafio4remake-1.0.0%2B1.21.1-neoforge.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "disconnect-packet-fix-neoforge-2.0.1",
+                                            "id":  "curse.maven:disconnect-packet-fix-neoforge-2.0.1:1.0.0",
                                             "name":  "disconnect-packet-fix-neoforge-2.0.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4224,7 +4224,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "doespotatotick-1.21.1-5.6.4",
+                                            "id":  "curse.maven:doespotatotick-1.21.1-5.6.4:1.0.0",
                                             "name":  "doespotatotick-1.21.1-5.6.4",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4234,7 +4234,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "doubledoors-1.21.1-7.5",
+                                            "id":  "curse.maven:doubledoors-1.21.1-7.5:1.0.0",
                                             "name":  "doubledoors-1.21.1-7.5",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4244,7 +4244,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "drippyloadingscreen_neoforge_3.1.5_MC_1.21.1",
+                                            "id":  "curse.maven:drippyloadingscreen_neoforge_3.1.5_MC_1.21.1:1.0.0",
                                             "name":  "drippyloadingscreen_neoforge_3.1.5_MC_1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4254,7 +4254,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "duplicationless-1.21.1-1.2.1",
+                                            "id":  "curse.maven:duplicationless-1.21.1-1.2.1:1.0.0",
                                             "name":  "duplicationless-1.21.1-1.2.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4264,7 +4264,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "enchdesc-neoforge-1.21.1-21.1.11",
+                                            "id":  "curse.maven:enchdesc-neoforge-1.21.1-21.1.11:1.0.0",
                                             "name":  "enchdesc-neoforge-1.21.1-21.1.11",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4274,7 +4274,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "entity_model_features-3.3.15-1.21-neoforge",
+                                            "id":  "curse.maven:entity_model_features-3.3.15-1.21-neoforge:1.0.0",
                                             "name":  "entity_model_features-3.3.15-1.21-neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4284,7 +4284,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "entity_texture_features-7.2.8-1.21-neoforge",
+                                            "id":  "curse.maven:entity_texture_features-7.2.8-1.21-neoforge:1.0.0",
                                             "name":  "entity_texture_features-7.2.8-1.21-neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4294,7 +4294,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "entityculling-neoforge-1.12.2-mc1.21.1",
+                                            "id":  "curse.maven:entityculling-neoforge-1.12.2-mc1.21.1:1.0.0",
                                             "name":  "entityculling-neoforge-1.12.2-mc1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4304,7 +4304,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "fancymenu_neoforge_3.11.0_MC_1.21.1",
+                                            "id":  "curse.maven:fancymenu_neoforge_3.11.0_MC_1.21.1:1.0.0",
                                             "name":  "fancymenu_neoforge_3.11.0_MC_1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4314,7 +4314,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "fastasyncworldsave-1.21-2.6",
+                                            "id":  "curse.maven:fastasyncworldsave-1.21-2.6:1.0.0",
                                             "name":  "fastasyncworldsave-1.21-2.6",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4324,7 +4324,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "fast-ip-ping-v1.0.12-mc1.21.1-neoforge",
+                                            "id":  "curse.maven:fast-ip-ping-v1.0.12-mc1.21.1-neoforge:1.0.0",
                                             "name":  "fast-ip-ping-v1.0.12-mc1.21.1-neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4334,7 +4334,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "fastpaintings-1.21-1.3.1-neoforge",
+                                            "id":  "curse.maven:fastpaintings-1.21-1.3.1-neoforge:1.0.0",
                                             "name":  "fastpaintings-1.21-1.3.1-neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4344,7 +4344,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "FastSuite-1.21.1-6.0.7",
+                                            "id":  "curse.maven:FastSuite-1.21.1-6.0.7:1.0.0",
                                             "name":  "FastSuite-1.21.1-6.0.7",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4354,7 +4354,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "FastWorkbench-1.21.1-9.1.3",
+                                            "id":  "curse.maven:FastWorkbench-1.21.1-9.1.3:1.0.0",
                                             "name":  "FastWorkbench-1.21.1-9.1.3",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4364,7 +4364,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "ferritecore-7.0.3-neoforge",
+                                            "id":  "curse.maven:ferritecore-7.0.3-neoforge:1.0.0",
                                             "name":  "ferritecore-7.0.3-neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4374,7 +4374,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "fluidium-1.21.1-1.4.0",
+                                            "id":  "curse.maven:fluidium-1.21.1-1.4.0:1.0.0",
                                             "name":  "fluidium-1.21.1-1.4.0",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4384,7 +4384,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "fusion-1.3.17-neoforge-mc1.21.1",
+                                            "id":  "curse.maven:fusion-1.3.17-neoforge-mc1.21.1:1.0.0",
                                             "name":  "fusion-1.3.17-neoforge-mc1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4394,17 +4394,17 @@
                                                          }
                                         },
                                         {
-                                            "id":  "fzzy_config-0.7.7+fix1+1.21+neoforge",
+                                            "id":  "curse.maven:fzzy_config-0.7.7+fix1+1.21+neoforge:1.0.0",
                                             "name":  "fzzy_config-0.7.7+fix1+1.21+neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  2392720,
                                                              "MD5":  "f453f946e3fbf1b46809141dba1aaeaf",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "Galacticraft-neoforge-5.4.23-1522025d",
+                                            "id":  "curse.maven:Galacticraft-neoforge-5.4.23-1522025d:1.0.0",
                                             "name":  "Galacticraft-neoforge-5.4.23-1522025d",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4414,7 +4414,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "geckolib-neoforge-1.21.1-4.9.6",
+                                            "id":  "curse.maven:geckolib-neoforge-1.21.1-4.9.6:1.0.0",
                                             "name":  "geckolib-neoforge-1.21.1-4.9.6",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4424,7 +4424,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "gpumemleakfix-1.21-1.8",
+                                            "id":  "curse.maven:gpumemleakfix-1.21-1.8:1.0.0",
                                             "name":  "gpumemleakfix-1.21-1.8",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4434,17 +4434,17 @@
                                                          }
                                         },
                                         {
-                                            "id":  "ImmediatelyFast-NeoForge-1.6.15+1.21.1",
+                                            "id":  "curse.maven:ImmediatelyFast-NeoForge-1.6.15+1.21.1:1.0.0",
                                             "name":  "ImmediatelyFast-NeoForge-1.6.15+1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  368896,
                                                              "MD5":  "246e7a78710e73e070118a671b1d2d87",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "immersive_optimization-neoforge-1.21.1-0.2.0",
+                                            "id":  "curse.maven:immersive_optimization-neoforge-1.21.1-0.2.0:1.0.0",
                                             "name":  "immersive_optimization-neoforge-1.21.1-0.2.0",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4454,7 +4454,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "incontrol-1.21-10.3.1",
+                                            "id":  "curse.maven:incontrol-1.21-10.3.1:1.0.0",
                                             "name":  "incontrol-1.21-10.3.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4464,7 +4464,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "itemblacklist-1.21.1-1.1.4",
+                                            "id":  "curse.maven:itemblacklist-1.21.1-1.1.4:1.0.0",
                                             "name":  "itemblacklist-1.21.1-1.1.4",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4474,7 +4474,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "jauml-neoforge-1.21.1-3.0.0",
+                                            "id":  "curse.maven:jauml-neoforge-1.21.1-3.0.0:1.0.0",
                                             "name":  "jauml-neoforge-1.21.1-3.0.0",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4484,7 +4484,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "jei-1.21.1-neoforge-19.76.1.484",
+                                            "id":  "curse.maven:jei-1.21.1-neoforge-19.76.1.484:1.0.0",
                                             "name":  "jei-1.21.1-neoforge-19.76.1.484",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4494,7 +4494,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "journeymap-neoforge-1.21.1-6.0.10",
+                                            "id":  "curse.maven:journeymap-neoforge-1.21.1-6.0.10:1.0.0",
                                             "name":  "journeymap-neoforge-1.21.1-6.0.10",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4504,17 +4504,17 @@
                                                          }
                                         },
                                         {
-                                            "id":  "kjsgen-neoforge-2.0.6+mc1.21.1",
+                                            "id":  "curse.maven:kjsgen-neoforge-2.0.6+mc1.21.1:1.0.0",
                                             "name":  "kjsgen-neoforge-2.0.6+mc1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  310826,
                                                              "MD5":  "da26898934d117e025d782d048809ae3",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kjsgen-neoforge-2.0.6+mc1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kjsgen-neoforge-2.0.6%2Bmc1.21.1.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "konkrete_neoforge_1.9.9_MC_1.21",
+                                            "id":  "curse.maven:konkrete_neoforge_1.9.9_MC_1.21:1.0.0",
                                             "name":  "konkrete_neoforge_1.9.9_MC_1.21",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4524,7 +4524,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "kotlinforforge-5.13.0-all",
+                                            "id":  "curse.maven:kotlinforforge-5.13.0-all:1.0.0",
                                             "name":  "kotlinforforge-5.13.0-all",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4534,7 +4534,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1",
+                                            "id":  "curse.maven:krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1:1.0.0",
                                             "name":  "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4544,7 +4544,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "kubejsadditions-neoforge-1.21.1-6.0.0",
+                                            "id":  "curse.maven:kubejsadditions-neoforge-1.21.1-6.0.0:1.0.0",
                                             "name":  "kubejsadditions-neoforge-1.21.1-6.0.0",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4554,7 +4554,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "kubejsjourneymap-1.0.0",
+                                            "id":  "curse.maven:kubejsjourneymap-1.0.0:1.0.0",
                                             "name":  "kubejsjourneymap-1.0.0",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4564,7 +4564,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "kubejs-neoforge-2101.7.2-build.381",
+                                            "id":  "curse.maven:kubejs-neoforge-2101.7.2-build.381:1.0.0",
                                             "name":  "kubejs-neoforge-2101.7.2-build.381",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4574,7 +4574,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "kube-utils-21.1.3",
+                                            "id":  "curse.maven:kube-utils-21.1.3:1.0.0",
                                             "name":  "kube-utils-21.1.3",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4584,7 +4584,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "LagshieldV16",
+                                            "id":  "curse.maven:LagshieldV16:1.0.0",
                                             "name":  "LagshieldV16",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4594,27 +4594,27 @@
                                                          }
                                         },
                                         {
-                                            "id":  "MachineLib-neoforge-0.7.0+20260710",
+                                            "id":  "curse.maven:MachineLib-neoforge-0.7.0+20260710:1.0.0",
                                             "name":  "MachineLib-neoforge-0.7.0+20260710",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  361032,
                                                              "MD5":  "740c3a77a9879a6138f7b1def82a9a48",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/MachineLib-neoforge-0.7.0+20260710.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/MachineLib-neoforge-0.7.0%2B20260710.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "mafglib-0.4.3+mc1.21.1",
+                                            "id":  "curse.maven:mafglib-0.4.3+mc1.21.1:1.0.0",
                                             "name":  "mafglib-0.4.3+mc1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  1314767,
                                                              "MD5":  "3b3dafc71cfb16845d3e019a0d8670ec",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/mafglib-0.4.3+mc1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/mafglib-0.4.3%2Bmc1.21.1.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "melody_neoforge_1.0.10_MC_1.21",
+                                            "id":  "curse.maven:melody_neoforge_1.0.10_MC_1.21:1.0.0",
                                             "name":  "melody_neoforge_1.0.10_MC_1.21",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4624,7 +4624,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "mezz_config-1.21.1-neoforge-0.7.1-standalone",
+                                            "id":  "curse.maven:mezz_config-1.21.1-neoforge-0.7.1-standalone:1.0.0",
                                             "name":  "mezz_config-1.21.1-neoforge-0.7.1-standalone",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4634,7 +4634,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "minevegas-casino-neoforge-1.21.1-1.1.3",
+                                            "id":  "curse.maven:minevegas-casino-neoforge-1.21.1-1.1.3:1.0.0",
                                             "name":  "minevegas-casino-neoforge-1.21.1-1.1.3",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4644,7 +4644,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "modelfix-1.21-1.10",
+                                            "id":  "curse.maven:modelfix-1.21-1.10:1.0.0",
                                             "name":  "modelfix-1.21-1.10",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4654,7 +4654,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "modernfix-neoforge-5.28.0-mc1.21.1",
+                                            "id":  "curse.maven:modernfix-neoforge-5.28.0-mc1.21.1:1.0.0",
                                             "name":  "modernfix-neoforge-5.28.0-mc1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4664,7 +4664,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "moonlight-1.21.1-3.9.3-neoforge",
+                                            "id":  "curse.maven:moonlight-1.21.1-3.9.3-neoforge:1.0.0",
                                             "name":  "moonlight-1.21.1-3.9.3-neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4674,7 +4674,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "MouseTweaks-neoforge-mc1.21-2.26.1",
+                                            "id":  "curse.maven:MouseTweaks-neoforge-mc1.21-2.26.1:1.0.0",
                                             "name":  "MouseTweaks-neoforge-mc1.21-2.26.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4684,17 +4684,17 @@
                                                          }
                                         },
                                         {
-                                            "id":  "neoforge-carpet-1.21.1-1.0.8+v251027",
+                                            "id":  "curse.maven:neoforge-carpet-1.21.1-1.0.8+v251027:1.0.0",
                                             "name":  "neoforge-carpet-1.21.1-1.0.8+v251027",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  1498683,
                                                              "MD5":  "2c2a081f69bc7453d51f27b5d806e64f",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/neoforge-carpet-1.21.1-1.0.8+v251027.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/neoforge-carpet-1.21.1-1.0.8%2Bv251027.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "nerb-neoforge-0.6.2-1.21.1",
+                                            "id":  "curse.maven:nerb-neoforge-0.6.2-1.21.1:1.0.0",
                                             "name":  "nerb-neoforge-0.6.2-1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4704,7 +4704,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "netherportalfix-neoforge-1.21.1-21.1.1",
+                                            "id":  "curse.maven:netherportalfix-neoforge-1.21.1-21.1.1:1.0.0",
                                             "name":  "netherportalfix-neoforge-1.21.1-21.1.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4714,7 +4714,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "NoChatReports-NEOFORGE-1.21.1-v2.9.1",
+                                            "id":  "curse.maven:NoChatReports-NEOFORGE-1.21.1-v2.9.1:1.0.0",
                                             "name":  "NoChatReports-NEOFORGE-1.21.1-v2.9.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4724,7 +4724,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "OctoLib-NEOFORGE-0.6.3.3-1.21",
+                                            "id":  "curse.maven:OctoLib-NEOFORGE-0.6.3.3-1.21:1.0.0",
                                             "name":  "OctoLib-NEOFORGE-0.6.3.3-1.21",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4734,7 +4734,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "OptiLeaves-neoforge-1.21.1-2.0.1",
+                                            "id":  "curse.maven:OptiLeaves-neoforge-1.21.1-2.0.1:1.0.0",
                                             "name":  "OptiLeaves-neoforge-1.21.1-2.0.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4744,7 +4744,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "packetfixer-3.3.1-1.20.5-1.21.X-merged",
+                                            "id":  "curse.maven:packetfixer-3.3.1-1.20.5-1.21.X-merged:1.0.0",
                                             "name":  "packetfixer-3.3.1-1.20.5-1.21.X-merged",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4754,17 +4754,17 @@
                                                          }
                                         },
                                         {
-                                            "id":  "particle_core-0.3.3+1.21+neoforge",
+                                            "id":  "curse.maven:particle_core-0.3.3+1.21+neoforge:1.0.0",
                                             "name":  "particle_core-0.3.3+1.21+neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  138375,
                                                              "MD5":  "50d18b159cdda24351ed935aa60bd6ae",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/particle_core-0.3.3+1.21+neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/particle_core-0.3.3%2B1.21%2Bneoforge.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "Placebo-1.21.1-9.9.4",
+                                            "id":  "curse.maven:Placebo-1.21.1-9.9.4:1.0.0",
                                             "name":  "Placebo-1.21.1-9.9.4",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4774,7 +4774,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "pochideath-1.0.0-neoforge-1.21.1",
+                                            "id":  "curse.maven:pochideath-1.0.0-neoforge-1.21.1:1.0.0",
                                             "name":  "pochideath-1.0.0-neoforge-1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4784,7 +4784,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "prickle-neoforge-1.21.1-21.1.11",
+                                            "id":  "curse.maven:prickle-neoforge-1.21.1-21.1.11:1.0.0",
                                             "name":  "prickle-neoforge-1.21.1-21.1.11",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4794,7 +4794,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "resourcefulconfig-neoforge-1.21-3.0.11",
+                                            "id":  "curse.maven:resourcefulconfig-neoforge-1.21-3.0.11:1.0.0",
                                             "name":  "resourcefulconfig-neoforge-1.21-3.0.11",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4804,7 +4804,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "resourcefullib-neoforge-1.21-3.0.12",
+                                            "id":  "curse.maven:resourcefullib-neoforge-1.21-3.0.12:1.0.0",
                                             "name":  "resourcefullib-neoforge-1.21-3.0.12",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4814,7 +4814,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "resourcetrimmer-neoforge-1.21.1-21.1.5",
+                                            "id":  "curse.maven:resourcetrimmer-neoforge-1.21.1-21.1.5:1.0.0",
                                             "name":  "resourcetrimmer-neoforge-1.21.1-21.1.5",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4824,7 +4824,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "rhino-2101.2.7-build.85",
+                                            "id":  "curse.maven:rhino-2101.2.7-build.85:1.0.0",
                                             "name":  "rhino-2101.2.7-build.85",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4834,7 +4834,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "Searchables-neoforge-1.21.1-1.0.2",
+                                            "id":  "curse.maven:Searchables-neoforge-1.21.1-1.0.2:1.0.0",
                                             "name":  "Searchables-neoforge-1.21.1-1.0.2",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4844,17 +4844,17 @@
                                                          }
                                         },
                                         {
-                                            "id":  "servercore-neoforge-1.5.19+1.21.1",
+                                            "id":  "curse.maven:servercore-neoforge-1.5.19+1.21.1:1.0.0",
                                             "name":  "servercore-neoforge-1.5.19+1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  1462674,
                                                              "MD5":  "4fc82f2fe4ad2f93fcbe07130428101b",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/servercore-neoforge-1.5.19+1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/servercore-neoforge-1.5.19%2B1.21.1.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "skinlayers3d-neoforge-1.11.4-mc1.21.1",
+                                            "id":  "curse.maven:skinlayers3d-neoforge-1.11.4-mc1.21.1:1.0.0",
                                             "name":  "skinlayers3d-neoforge-1.11.4-mc1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4864,7 +4864,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "skinrestorer-2.11.1-1.21-neoforge",
+                                            "id":  "curse.maven:skinrestorer-2.11.1-1.21-neoforge:1.0.0",
                                             "name":  "skinrestorer-2.11.1-1.21-neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4874,7 +4874,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "skullskinless-neoforge-1.21.1-1.0.0",
+                                            "id":  "curse.maven:skullskinless-neoforge-1.21.1-1.0.0:1.0.0",
                                             "name":  "skullskinless-neoforge-1.21.1-1.0.0",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4884,7 +4884,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "smoothchunk-1.21-4.4",
+                                            "id":  "curse.maven:smoothchunk-1.21-4.4:1.0.0",
                                             "name":  "smoothchunk-1.21-4.4",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4894,27 +4894,27 @@
                                                          }
                                         },
                                         {
-                                            "id":  "sodium-extra-neoforge-0.9.5+mc1.21.1",
+                                            "id":  "curse.maven:sodium-extra-neoforge-0.9.5+mc1.21.1:1.0.0",
                                             "name":  "sodium-extra-neoforge-0.9.5+mc1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  483373,
                                                              "MD5":  "234f34e7c863e4e95ef802910ae0d055",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sodium-extra-neoforge-0.9.5%2Bmc1.21.1.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "sodium-neoforge-0.8.13+mc1.21.1",
+                                            "id":  "curse.maven:sodium-neoforge-0.8.13+mc1.21.1:1.0.0",
                                             "name":  "sodium-neoforge-0.8.13+mc1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
                                                              "size":  1292934,
                                                              "MD5":  "c2bc7287841c29e25ce553baae1700a0",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sodium-neoforge-0.8.13%2Bmc1.21.1.jar"
                                                          }
                                         },
                                         {
-                                            "id":  "sophisticatedbackpacks-1.21.1-3.26.24.2269",
+                                            "id":  "curse.maven:sophisticatedbackpacks-1.21.1-3.26.24.2269:1.0.0",
                                             "name":  "sophisticatedbackpacks-1.21.1-3.26.24.2269",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4924,7 +4924,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "sophisticatedcore-1.21.1-1.5.45.2513",
+                                            "id":  "curse.maven:sophisticatedcore-1.21.1-1.5.45.2513:1.0.0",
                                             "name":  "sophisticatedcore-1.21.1-1.5.45.2513",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4934,7 +4934,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "sound-physics-remastered-neoforge-1.21.1-1.5.2",
+                                            "id":  "curse.maven:sound-physics-remastered-neoforge-1.21.1-1.5.2:1.0.0",
                                             "name":  "sound-physics-remastered-neoforge-1.21.1-1.5.2",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4944,7 +4944,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "spark-1.10.124-neoforge",
+                                            "id":  "curse.maven:spark-1.10.124-neoforge:1.0.0",
                                             "name":  "spark-1.10.124-neoforge",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4954,7 +4954,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "supermartijn642corelib-1.1.26b-neoforge-mc1.21",
+                                            "id":  "curse.maven:supermartijn642corelib-1.1.26b-neoforge-mc1.21:1.0.0",
                                             "name":  "supermartijn642corelib-1.1.26b-neoforge-mc1.21",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4964,7 +4964,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "TerraBlender-neoforge-1.21.1-4.1.0.8",
+                                            "id":  "curse.maven:TerraBlender-neoforge-1.21.1-4.1.0.8:1.0.0",
                                             "name":  "TerraBlender-neoforge-1.21.1-4.1.0.8",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4974,7 +4974,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "tickstabilizer-mc1.21.1-neoforge-1.0.3",
+                                            "id":  "curse.maven:tickstabilizer-mc1.21.1-neoforge-1.0.3:1.0.0",
                                             "name":  "tickstabilizer-mc1.21.1-neoforge-1.0.3",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4984,7 +4984,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "voicechat-neoforge-1.21.1-2.6.22",
+                                            "id":  "curse.maven:voicechat-neoforge-1.21.1-2.6.22:1.0.0",
                                             "name":  "voicechat-neoforge-1.21.1-2.6.22",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -4994,7 +4994,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "voice-physics-forge-neoforge-2.12.7-mc1.16.5-26.x",
+                                            "id":  "curse.maven:voice-physics-forge-neoforge-2.12.7-mc1.16.5-26.x:1.0.0",
                                             "name":  "voice-physics-forge-neoforge-2.12.7-mc1.16.5-26.x",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -5004,7 +5004,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "vss-0.2.12-neoforge-1.21.1",
+                                            "id":  "curse.maven:vss-0.2.12-neoforge-1.21.1:1.0.0",
                                             "name":  "vss-0.2.12-neoforge-1.21.1",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -5014,7 +5014,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "watut-neoforge-1.21.0-1.2.7",
+                                            "id":  "curse.maven:watut-neoforge-1.21.0-1.2.7:1.0.0",
                                             "name":  "watut-neoforge-1.21.0-1.2.7",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -5024,7 +5024,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "worldedit-mod-7.3.8",
+                                            "id":  "curse.maven:worldedit-mod-7.3.8:1.0.0",
                                             "name":  "worldedit-mod-7.3.8",
                                             "type":  "ForgeMod",
                                             "artifact":  {
@@ -5034,7 +5034,7 @@
                                                          }
                                         },
                                         {
-                                            "id":  "xp_stream-neoforge-1.21.1-1.1.4",
+                                            "id":  "curse.maven:xp_stream-neoforge-1.21.1-1.1.4:1.0.0",
                                             "name":  "xp_stream-neoforge-1.21.1-1.1.4",
                                             "type":  "ForgeMod",
                                             "artifact":  {
