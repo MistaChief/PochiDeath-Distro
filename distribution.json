@@ -527,12 +527,12 @@
                                                                    "id":  "net.minecraft:client:1.21.1-20240808.144430:srg",
                                                                    "name":  "Minecraft Client (srg)",
                                                                    "type":  "Library",
-                                                                   "classpath":  false,
                                                                    "artifact":  {
                                                                                     "size":  18725656,
                                                                                     "MD5":  "24d790d385dff0146020f1875b969e52",
                                                                                     "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar"
-                                                                                }
+                                                                                },
+                                                                   "classpath":  false
                                                                },
                                                                {
                                                                    "id":  "net.minecraft:client:1.21.1-20240808.144430:extra",
@@ -3937,1111 +3937,1222 @@
                                         {
                                             "id":  "adaptive_performance_tweaks-neoforge-1.21.1-12.10.0",
                                             "name":  "adaptive_performance_tweaks-neoforge-1.21.1-12.10.0",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  496835,
                                                              "MD5":  "c5720c5b4f6ae69210670ec42a2fab56",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/adaptive_performance_tweaks-neoforge-1.21.1-12.10.0.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/adaptive_performance_tweaks-neoforge-1.21.1-12.10.0.jar",
+                                                             "path":  "mods/adaptive_performance_tweaks-neoforge-1.21.1-12.10.0.jar"
                                                          }
                                         },
                                         {
                                             "id":  "AI-Improvements-1.21-0.5.3",
                                             "name":  "AI-Improvements-1.21-0.5.3",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  28984,
                                                              "MD5":  "fd80ae9f154ac230e60fb138f9b5453f",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/AI-Improvements-1.21-0.5.3.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/AI-Improvements-1.21-0.5.3.jar",
+                                                             "path":  "mods/AI-Improvements-1.21-0.5.3.jar"
                                                          }
                                         },
                                         {
                                             "id":  "alltheleaks-1.1.16-1.21.1-neoforge",
                                             "name":  "alltheleaks-1.1.16-1.21.1-neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  573753,
                                                              "MD5":  "cca11f0a0cdf1bc25f92148a39b8d4db",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/alltheleaks-1.1.16-1.21.1-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/alltheleaks-1.1.16-1.21.1-neoforge.jar",
+                                                             "path":  "mods/alltheleaks-1.1.16-1.21.1-neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "appleskin-neoforge-mc1.21-3.0.9",
                                             "name":  "appleskin-neoforge-mc1.21-3.0.9",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  75804,
                                                              "MD5":  "db5fe7619d502cf5b9bc972a955cd3bc",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/appleskin-neoforge-mc1.21-3.0.9.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+                                                             "path":  "mods/appleskin-neoforge-mc1.21-3.0.9.jar"
                                                          }
                                         },
                                         {
                                             "id":  "architectury-13.0.12-neoforge",
                                             "name":  "architectury-13.0.12-neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  584731,
                                                              "MD5":  "856f166b6a964502078ce9d4a5c76013",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/architectury-13.0.12-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/architectury-13.0.12-neoforge.jar",
+                                                             "path":  "mods/architectury-13.0.12-neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "badmobs-neoforge-1.21.1-21.1.1",
                                             "name":  "badmobs-neoforge-1.21.1-21.1.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  31421,
                                                              "MD5":  "f036cb775a6b7ac62175a043b423ee2b",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/badmobs-neoforge-1.21.1-21.1.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/badmobs-neoforge-1.21.1-21.1.1.jar",
+                                                             "path":  "mods/badmobs-neoforge-1.21.1-21.1.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "BadOptimizations-3.0.1-1.20.6-1.21.8",
                                             "name":  "BadOptimizations-3.0.1-1.20.6-1.21.8",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  122050,
                                                              "MD5":  "5cba44a3354f8040b407393a4c1de2d9",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+                                                             "path":  "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar"
                                                          }
                                         },
                                         {
                                             "id":  "badpackets-neo-0.8.2",
                                             "name":  "badpackets-neo-0.8.2",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  54641,
                                                              "MD5":  "4fe656b58e247341dbdf815d161af375",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/badpackets-neo-0.8.2.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/badpackets-neo-0.8.2.jar",
+                                                             "path":  "mods/badpackets-neo-0.8.2.jar"
                                                          }
                                         },
                                         {
                                             "id":  "balm-neoforge-1.21.1-21.0.68",
                                             "name":  "balm-neoforge-1.21.1-21.0.68",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  786009,
                                                              "MD5":  "19bbfcd94fb876e0f90f49861b718b14",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/balm-neoforge-1.21.1-21.0.68.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/balm-neoforge-1.21.1-21.0.68.jar",
+                                                             "path":  "mods/balm-neoforge-1.21.1-21.0.68.jar"
                                                          }
                                         },
                                         {
                                             "id":  "Better Item Despawn - Neoforge-1.21.1-1.1.0",
                                             "name":  "Better Item Despawn - Neoforge-1.21.1-1.1.0",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  29011,
                                                              "MD5":  "0017dc50c261c8bbab799a4df645cf9e",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Better Item Despawn - Neoforge-1.21.1-1.1.0.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Better Item Despawn - Neoforge-1.21.1-1.1.0.jar",
+                                                             "path":  "mods/Better Item Despawn - Neoforge-1.21.1-1.1.0.jar"
                                                          }
                                         },
                                         {
                                             "id":  "better-advanced-tooltips-2101.1.0-build.5",
                                             "name":  "better-advanced-tooltips-2101.1.0-build.5",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  37653,
                                                              "MD5":  "edf97f2f11f57fffb4ed6d71c7b4508a",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/better-advanced-tooltips-2101.1.0-build.5.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/better-advanced-tooltips-2101.1.0-build.5.jar",
+                                                             "path":  "mods/better-advanced-tooltips-2101.1.0-build.5.jar"
                                                          }
                                         },
                                         {
                                             "id":  "better-compatability-checker-neoforge-21.1.8",
                                             "name":  "better-compatability-checker-neoforge-21.1.8",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  25085,
                                                              "MD5":  "0976995753b9426ecb11d189bfe9714d",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/better-compatability-checker-neoforge-21.1.8.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/better-compatability-checker-neoforge-21.1.8.jar",
+                                                             "path":  "mods/better-compatability-checker-neoforge-21.1.8.jar"
                                                          }
                                         },
                                         {
                                             "id":  "betterfpsdist-1.21.1-6.1",
                                             "name":  "betterfpsdist-1.21.1-6.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  23505,
                                                              "MD5":  "fd656f3c8ebbaffe87a5a42c7331c425",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/betterfpsdist-1.21.1-6.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/betterfpsdist-1.21.1-6.1.jar",
+                                                             "path":  "mods/betterfpsdist-1.21.1-6.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "bookshelf-neoforge-1.21.1-21.1.81",
                                             "name":  "bookshelf-neoforge-1.21.1-21.1.81",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  328813,
                                                              "MD5":  "9f627fe031221159d74a491e279f773a",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/bookshelf-neoforge-1.21.1-21.1.81.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
+                                                             "path":  "mods/bookshelf-neoforge-1.21.1-21.1.81.jar"
                                                          }
                                         },
                                         {
                                             "id":  "chunkloadingprofiler-1.21.1+0.0.6",
                                             "name":  "chunkloadingprofiler-1.21.1+0.0.6",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  31736,
                                                              "MD5":  "c144747240567f835e5df48f2fa8a81e",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/chunkloadingprofiler-1.21.1+0.0.6.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/chunkloadingprofiler-1.21.1+0.0.6.jar",
+                                                             "path":  "mods/chunkloadingprofiler-1.21.1+0.0.6.jar"
                                                          }
                                         },
                                         {
                                             "id":  "Chunky-NeoForge-1.4.23",
                                             "name":  "Chunky-NeoForge-1.4.23",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  340572,
                                                              "MD5":  "c461f3132c48d7bc71a9f2b307273a88",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Chunky-NeoForge-1.4.23.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Chunky-NeoForge-1.4.23.jar",
+                                                             "path":  "mods/Chunky-NeoForge-1.4.23.jar"
                                                          }
                                         },
                                         {
                                             "id":  "citresewn-neoforge-1.21.1-0",
                                             "name":  "citresewn-neoforge-1.21.1-0",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  203987,
                                                              "MD5":  "99cb6fc7c4495870d01301c4bc2b0fcf",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/citresewn-neoforge-1.21.1-0.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/citresewn-neoforge-1.21.1-0.jar",
+                                                             "path":  "mods/citresewn-neoforge-1.21.1-0.jar"
                                                          }
                                         },
                                         {
                                             "id":  "cloth-config-15.0.140-neoforge",
                                             "name":  "cloth-config-15.0.140-neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  1163890,
                                                              "MD5":  "4c3757160403fcccb8ad468c2ea22862",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/cloth-config-15.0.140-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/cloth-config-15.0.140-neoforge.jar",
+                                                             "path":  "mods/cloth-config-15.0.140-neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "Clumps-neoforge-1.21.1-19.0.0.1",
                                             "name":  "Clumps-neoforge-1.21.1-19.0.0.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  18382,
                                                              "MD5":  "8b42a9d7a72bde90fa061d17e2859e7b",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Clumps-neoforge-1.21.1-19.0.0.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+                                                             "path":  "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "collective-1.21.1-8.88",
                                             "name":  "collective-1.21.1-8.88",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  1634642,
                                                              "MD5":  "f1cd39f0bae96125a2904555ae22e4dd",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/collective-1.21.1-8.88.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/collective-1.21.1-8.88.jar",
+                                                             "path":  "mods/collective-1.21.1-8.88.jar"
                                                          }
                                         },
                                         {
                                             "id":  "common-storage-lib-neoforge-1.21.1-0.0.10",
                                             "name":  "common-storage-lib-neoforge-1.21.1-0.0.10",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  309860,
                                                              "MD5":  "b77c0efa2d4e8738ce40710cf826ecbd",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/common-storage-lib-neoforge-1.21.1-0.0.10.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+                                                             "path":  "mods/common-storage-lib-neoforge-1.21.1-0.0.10.jar"
                                                          }
                                         },
                                         {
                                             "id":  "connectedglass-1.1.14-neoforge-mc1.21",
                                             "name":  "connectedglass-1.1.14-neoforge-mc1.21",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  819976,
                                                              "MD5":  "978a7bee8daa65f9e3b480405e6da41c",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/connectedglass-1.1.14-neoforge-mc1.21.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/connectedglass-1.1.14-neoforge-mc1.21.jar",
+                                                             "path":  "mods/connectedglass-1.1.14-neoforge-mc1.21.jar"
                                                          }
                                         },
                                         {
                                             "id":  "Controlling-neoforge-1.21.1-19.0.7",
                                             "name":  "Controlling-neoforge-1.21.1-19.0.7",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  77540,
                                                              "MD5":  "fa0663b3f137ff7e29eb77298fff3086",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Controlling-neoforge-1.21.1-19.0.7.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Controlling-neoforge-1.21.1-19.0.7.jar",
+                                                             "path":  "mods/Controlling-neoforge-1.21.1-19.0.7.jar"
                                                          }
                                         },
                                         {
                                             "id":  "coroutil-neoforge-1.21.0-1.3.9",
                                             "name":  "coroutil-neoforge-1.21.0-1.3.9",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  65716,
                                                              "MD5":  "741721a51d325dfccf1b74f0a792bd88",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/coroutil-neoforge-1.21.0-1.3.9.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/coroutil-neoforge-1.21.0-1.3.9.jar",
+                                                             "path":  "mods/coroutil-neoforge-1.21.0-1.3.9.jar"
                                                          }
                                         },
                                         {
                                             "id":  "CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12",
                                             "name":  "CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  3481341,
                                                              "MD5":  "9f9ad561ad8ad08d5bb492675a0456b9",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar",
+                                                             "path":  "mods/CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar"
                                                          }
                                         },
                                         {
                                             "id":  "cupboard-1.21.1-4.2",
                                             "name":  "cupboard-1.21.1-4.2",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  30517,
                                                              "MD5":  "157cec3eeae81606df0183c9f6bdf341",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/cupboard-1.21.1-4.2.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/cupboard-1.21.1-4.2.jar",
+                                                             "path":  "mods/cupboard-1.21.1-4.2.jar"
                                                          }
                                         },
                                         {
                                             "id":  "curios-neoforge-9.6.1-1.21.1",
                                             "name":  "curios-neoforge-9.6.1-1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  411934,
                                                              "MD5":  "f20aca8c63f25e0897f5c877c490e5c7",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/curios-neoforge-9.6.1-1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/curios-neoforge-9.6.1-1.21.1.jar",
+                                                             "path":  "mods/curios-neoforge-9.6.1-1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "dedsafio4remake-1.0.0+1.21.1-neoforge",
                                             "name":  "dedsafio4remake-1.0.0+1.21.1-neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  24302,
                                                              "MD5":  "43524b43add89c2a9120e807d8e7292c",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/dedsafio4remake-1.0.0+1.21.1-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/dedsafio4remake-1.0.0+1.21.1-neoforge.jar",
+                                                             "path":  "mods/dedsafio4remake-1.0.0+1.21.1-neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "disconnect-packet-fix-neoforge-2.0.1",
                                             "name":  "disconnect-packet-fix-neoforge-2.0.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  8231,
                                                              "MD5":  "a03d8fe52660976d2885af738fc082b7",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/disconnect-packet-fix-neoforge-2.0.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/disconnect-packet-fix-neoforge-2.0.1.jar",
+                                                             "path":  "mods/disconnect-packet-fix-neoforge-2.0.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "doespotatotick-1.21.1-5.6.4",
                                             "name":  "doespotatotick-1.21.1-5.6.4",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  46635,
                                                              "MD5":  "91f6cd797123835d55995d2a4be596e6",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/doespotatotick-1.21.1-5.6.4.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/doespotatotick-1.21.1-5.6.4.jar",
+                                                             "path":  "mods/doespotatotick-1.21.1-5.6.4.jar"
                                                          }
                                         },
                                         {
                                             "id":  "doubledoors-1.21.1-7.5",
                                             "name":  "doubledoors-1.21.1-7.5",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  71436,
                                                              "MD5":  "43da68473eec323a665e3798d7c681a9",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/doubledoors-1.21.1-7.5.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/doubledoors-1.21.1-7.5.jar",
+                                                             "path":  "mods/doubledoors-1.21.1-7.5.jar"
                                                          }
                                         },
                                         {
                                             "id":  "drippyloadingscreen_neoforge_3.1.5_MC_1.21.1",
                                             "name":  "drippyloadingscreen_neoforge_3.1.5_MC_1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  168632,
                                                              "MD5":  "41953cf1db90494f98f97f915716a016",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.jar",
+                                                             "path":  "mods/drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "duplicationless-1.21.1-1.2.1",
                                             "name":  "duplicationless-1.21.1-1.2.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  230919,
                                                              "MD5":  "59c0c69e2842580b2a53238c6c42af54",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/duplicationless-1.21.1-1.2.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/duplicationless-1.21.1-1.2.1.jar",
+                                                             "path":  "mods/duplicationless-1.21.1-1.2.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "enchdesc-neoforge-1.21.1-21.1.11",
                                             "name":  "enchdesc-neoforge-1.21.1-21.1.11",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  82648,
                                                              "MD5":  "0314f02f2f7ec9af0b589b66388d0d91",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/enchdesc-neoforge-1.21.1-21.1.11.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/enchdesc-neoforge-1.21.1-21.1.11.jar",
+                                                             "path":  "mods/enchdesc-neoforge-1.21.1-21.1.11.jar"
                                                          }
                                         },
                                         {
                                             "id":  "entity_model_features-3.3.15-1.21-neoforge",
                                             "name":  "entity_model_features-3.3.15-1.21-neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  667184,
                                                              "MD5":  "4bbe01bd8586902e12b73760f34c8dce",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/entity_model_features-3.3.15-1.21-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/entity_model_features-3.3.15-1.21-neoforge.jar",
+                                                             "path":  "mods/entity_model_features-3.3.15-1.21-neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "entity_texture_features-7.2.8-1.21-neoforge",
                                             "name":  "entity_texture_features-7.2.8-1.21-neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  818036,
                                                              "MD5":  "ba06cee2d1d727f3868a8e4194b92b08",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/entity_texture_features-7.2.8-1.21-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/entity_texture_features-7.2.8-1.21-neoforge.jar",
+                                                             "path":  "mods/entity_texture_features-7.2.8-1.21-neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "entityculling-neoforge-1.12.2-mc1.21.1",
                                             "name":  "entityculling-neoforge-1.12.2-mc1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  1524256,
                                                              "MD5":  "41fbbaeaff69d6a870abda23041cdef2",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/entityculling-neoforge-1.12.2-mc1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
+                                                             "path":  "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "fancymenu_neoforge_3.11.0_MC_1.21.1",
                                             "name":  "fancymenu_neoforge_3.11.0_MC_1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  37849270,
                                                              "MD5":  "d66b56c9f6387be08a0dc34f95f2bc35",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fancymenu_neoforge_3.11.0_MC_1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fancymenu_neoforge_3.11.0_MC_1.21.1.jar",
+                                                             "path":  "mods/fancymenu_neoforge_3.11.0_MC_1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "fastasyncworldsave-1.21-2.6",
                                             "name":  "fastasyncworldsave-1.21-2.6",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  11050,
                                                              "MD5":  "4df9371b5466dfbb56c375f4963f2845",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fastasyncworldsave-1.21-2.6.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fastasyncworldsave-1.21-2.6.jar",
+                                                             "path":  "mods/fastasyncworldsave-1.21-2.6.jar"
                                                          }
                                         },
                                         {
                                             "id":  "fast-ip-ping-v1.0.12-mc1.21.1-neoforge",
                                             "name":  "fast-ip-ping-v1.0.12-mc1.21.1-neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  10414,
                                                              "MD5":  "0d0ee9e26a7cf9ee2122780f772cd197",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar",
+                                                             "path":  "mods/fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "fastpaintings-1.21-1.3.1-neoforge",
                                             "name":  "fastpaintings-1.21-1.3.1-neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  155814,
                                                              "MD5":  "c35523f518a3eae8dc64fbb4e5127d88",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fastpaintings-1.21-1.3.1-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fastpaintings-1.21-1.3.1-neoforge.jar",
+                                                             "path":  "mods/fastpaintings-1.21-1.3.1-neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "FastSuite-1.21.1-6.0.7",
                                             "name":  "FastSuite-1.21.1-6.0.7",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  28193,
                                                              "MD5":  "010a9646123e843de2468805068f0c34",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/FastSuite-1.21.1-6.0.7.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/FastSuite-1.21.1-6.0.7.jar",
+                                                             "path":  "mods/FastSuite-1.21.1-6.0.7.jar"
                                                          }
                                         },
                                         {
                                             "id":  "FastWorkbench-1.21.1-9.1.3",
                                             "name":  "FastWorkbench-1.21.1-9.1.3",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  28635,
                                                              "MD5":  "9001c37d25561e2722d15b8ac0cfd869",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/FastWorkbench-1.21.1-9.1.3.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/FastWorkbench-1.21.1-9.1.3.jar",
+                                                             "path":  "mods/FastWorkbench-1.21.1-9.1.3.jar"
                                                          }
                                         },
                                         {
                                             "id":  "ferritecore-7.0.3-neoforge",
                                             "name":  "ferritecore-7.0.3-neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  121559,
                                                              "MD5":  "e0374dac41d6c641903f9e241911e1d3",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/ferritecore-7.0.3-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/ferritecore-7.0.3-neoforge.jar",
+                                                             "path":  "mods/ferritecore-7.0.3-neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "fluidium-1.21.1-1.4.0",
                                             "name":  "fluidium-1.21.1-1.4.0",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  18472,
                                                              "MD5":  "e04fe2324bffaf028f7ff6a151e4940b",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fluidium-1.21.1-1.4.0.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fluidium-1.21.1-1.4.0.jar",
+                                                             "path":  "mods/fluidium-1.21.1-1.4.0.jar"
                                                          }
                                         },
                                         {
                                             "id":  "fusion-1.3.17-neoforge-mc1.21.1",
                                             "name":  "fusion-1.3.17-neoforge-mc1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  949827,
                                                              "MD5":  "e5576ef54b7f73dcb260aa7e192653fe",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fusion-1.3.17-neoforge-mc1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fusion-1.3.17-neoforge-mc1.21.1.jar",
+                                                             "path":  "mods/fusion-1.3.17-neoforge-mc1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "fzzy_config-0.7.7+fix1+1.21+neoforge",
                                             "name":  "fzzy_config-0.7.7+fix1+1.21+neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  2392720,
                                                              "MD5":  "f453f946e3fbf1b46809141dba1aaeaf",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+                                                             "path":  "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "Galacticraft-neoforge-5.4.23-1522025d",
                                             "name":  "Galacticraft-neoforge-5.4.23-1522025d",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  71641116,
                                                              "MD5":  "451195278d158d652841cfe227746ea8",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Galacticraft-neoforge-5.4.23-1522025d.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Galacticraft-neoforge-5.4.23-1522025d.jar",
+                                                             "path":  "mods/Galacticraft-neoforge-5.4.23-1522025d.jar"
                                                          }
                                         },
                                         {
                                             "id":  "geckolib-neoforge-1.21.1-4.9.6",
                                             "name":  "geckolib-neoforge-1.21.1-4.9.6",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  639024,
                                                              "MD5":  "c31be425b75880063ad622b86ae0fb93",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/geckolib-neoforge-1.21.1-4.9.6.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+                                                             "path":  "mods/geckolib-neoforge-1.21.1-4.9.6.jar"
                                                          }
                                         },
                                         {
                                             "id":  "gpumemleakfix-1.21-1.8",
                                             "name":  "gpumemleakfix-1.21-1.8",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  6574,
                                                              "MD5":  "96a47a7cff915294a949f73a5f2a8816",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/gpumemleakfix-1.21-1.8.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/gpumemleakfix-1.21-1.8.jar",
+                                                             "path":  "mods/gpumemleakfix-1.21-1.8.jar"
                                                          }
                                         },
                                         {
                                             "id":  "ImmediatelyFast-NeoForge-1.6.15+1.21.1",
                                             "name":  "ImmediatelyFast-NeoForge-1.6.15+1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  368896,
                                                              "MD5":  "246e7a78710e73e070118a671b1d2d87",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+                                                             "path":  "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "immersive_optimization-neoforge-1.21.1-0.2.0",
                                             "name":  "immersive_optimization-neoforge-1.21.1-0.2.0",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  56122,
                                                              "MD5":  "088a60b11a06d25e4b60bc08e1c1afb0",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/immersive_optimization-neoforge-1.21.1-0.2.0.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/immersive_optimization-neoforge-1.21.1-0.2.0.jar",
+                                                             "path":  "mods/immersive_optimization-neoforge-1.21.1-0.2.0.jar"
                                                          }
                                         },
                                         {
                                             "id":  "incontrol-1.21-10.3.1",
                                             "name":  "incontrol-1.21-10.3.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  357912,
                                                              "MD5":  "ae7f48ce8d6a03ebd52c98ef572770d6",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/incontrol-1.21-10.3.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/incontrol-1.21-10.3.1.jar",
+                                                             "path":  "mods/incontrol-1.21-10.3.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "itemblacklist-1.21.1-1.1.4",
                                             "name":  "itemblacklist-1.21.1-1.1.4",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  41007,
                                                              "MD5":  "f1ed8ef9fef8e9c14759c0dfeafd5013",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/itemblacklist-1.21.1-1.1.4.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/itemblacklist-1.21.1-1.1.4.jar",
+                                                             "path":  "mods/itemblacklist-1.21.1-1.1.4.jar"
                                                          }
                                         },
                                         {
                                             "id":  "jauml-neoforge-1.21.1-3.0.0",
                                             "name":  "jauml-neoforge-1.21.1-3.0.0",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  96107,
                                                              "MD5":  "cb2ffe869c14fdcac80fbde7698e605c",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/jauml-neoforge-1.21.1-3.0.0.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/jauml-neoforge-1.21.1-3.0.0.jar",
+                                                             "path":  "mods/jauml-neoforge-1.21.1-3.0.0.jar"
                                                          }
                                         },
                                         {
                                             "id":  "jei-1.21.1-neoforge-19.76.1.484",
                                             "name":  "jei-1.21.1-neoforge-19.76.1.484",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  7104181,
                                                              "MD5":  "b8a4a89d4b759188577967ce13f40082",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/jei-1.21.1-neoforge-19.76.1.484.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+                                                             "path":  "mods/jei-1.21.1-neoforge-19.76.1.484.jar"
                                                          }
                                         },
                                         {
                                             "id":  "journeymap-neoforge-1.21.1-6.0.10",
                                             "name":  "journeymap-neoforge-1.21.1-6.0.10",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  4329146,
                                                              "MD5":  "1e4c1cc248d387b62b282f8e7caf4875",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/journeymap-neoforge-1.21.1-6.0.10.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/journeymap-neoforge-1.21.1-6.0.10.jar",
+                                                             "path":  "mods/journeymap-neoforge-1.21.1-6.0.10.jar"
                                                          }
                                         },
                                         {
                                             "id":  "kjsgen-neoforge-2.0.6+mc1.21.1",
                                             "name":  "kjsgen-neoforge-2.0.6+mc1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  310826,
                                                              "MD5":  "da26898934d117e025d782d048809ae3",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kjsgen-neoforge-2.0.6+mc1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kjsgen-neoforge-2.0.6+mc1.21.1.jar",
+                                                             "path":  "mods/kjsgen-neoforge-2.0.6+mc1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "konkrete_neoforge_1.9.9_MC_1.21",
                                             "name":  "konkrete_neoforge_1.9.9_MC_1.21",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  618842,
                                                              "MD5":  "6e77d08299ea1ec7756a299263bc469b",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/konkrete_neoforge_1.9.9_MC_1.21.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
+                                                             "path":  "mods/konkrete_neoforge_1.9.9_MC_1.21.jar"
                                                          }
                                         },
                                         {
                                             "id":  "kotlinforforge-5.13.0-all",
                                             "name":  "kotlinforforge-5.13.0-all",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  7364729,
                                                              "MD5":  "4aa3558b0dde2f035fa5288505093e56",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kotlinforforge-5.13.0-all.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kotlinforforge-5.13.0-all.jar",
+                                                             "path":  "mods/kotlinforforge-5.13.0-all.jar"
                                                          }
                                         },
                                         {
                                             "id":  "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1",
                                             "name":  "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  1015871,
                                                              "MD5":  "1c215ed088f6d5a32d17656b089bae94",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+                                                             "path":  "mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "kubejsadditions-neoforge-1.21.1-6.0.0",
                                             "name":  "kubejsadditions-neoforge-1.21.1-6.0.0",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  183984,
                                                              "MD5":  "be3c0d771229c730cac09b2837e191f6",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kubejsadditions-neoforge-1.21.1-6.0.0.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kubejsadditions-neoforge-1.21.1-6.0.0.jar",
+                                                             "path":  "mods/kubejsadditions-neoforge-1.21.1-6.0.0.jar"
                                                          }
                                         },
                                         {
                                             "id":  "kubejsjourneymap-1.0.0",
                                             "name":  "kubejsjourneymap-1.0.0",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  9238,
                                                              "MD5":  "056479a36752cd6bc5a39d9b227db72b",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kubejsjourneymap-1.0.0.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kubejsjourneymap-1.0.0.jar",
+                                                             "path":  "mods/kubejsjourneymap-1.0.0.jar"
                                                          }
                                         },
                                         {
                                             "id":  "kubejs-neoforge-2101.7.2-build.381",
                                             "name":  "kubejs-neoforge-2101.7.2-build.381",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  2295092,
                                                              "MD5":  "05d34249894cbefd88b9a3e0224e9d01",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kubejs-neoforge-2101.7.2-build.381.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kubejs-neoforge-2101.7.2-build.381.jar",
+                                                             "path":  "mods/kubejs-neoforge-2101.7.2-build.381.jar"
                                                          }
                                         },
                                         {
                                             "id":  "kube-utils-21.1.3",
                                             "name":  "kube-utils-21.1.3",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  24789,
                                                              "MD5":  "cb5b5c148931308bc9518220742c90e3",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kube-utils-21.1.3.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kube-utils-21.1.3.jar",
+                                                             "path":  "mods/kube-utils-21.1.3.jar"
                                                          }
                                         },
                                         {
                                             "id":  "LagshieldV16",
                                             "name":  "LagshieldV16",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  88302,
                                                              "MD5":  "441abee12d141a8b43f00a6173ab334b",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/LagshieldV16.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/LagshieldV16.jar",
+                                                             "path":  "mods/LagshieldV16.jar"
                                                          }
                                         },
                                         {
                                             "id":  "MachineLib-neoforge-0.7.0+20260710",
                                             "name":  "MachineLib-neoforge-0.7.0+20260710",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  361032,
                                                              "MD5":  "740c3a77a9879a6138f7b1def82a9a48",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/MachineLib-neoforge-0.7.0+20260710.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/MachineLib-neoforge-0.7.0+20260710.jar",
+                                                             "path":  "mods/MachineLib-neoforge-0.7.0+20260710.jar"
                                                          }
                                         },
                                         {
                                             "id":  "mafglib-0.4.3+mc1.21.1",
                                             "name":  "mafglib-0.4.3+mc1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  1314767,
                                                              "MD5":  "3b3dafc71cfb16845d3e019a0d8670ec",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/mafglib-0.4.3+mc1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/mafglib-0.4.3+mc1.21.1.jar",
+                                                             "path":  "mods/mafglib-0.4.3+mc1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "melody_neoforge_1.0.10_MC_1.21",
                                             "name":  "melody_neoforge_1.0.10_MC_1.21",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  36096,
                                                              "MD5":  "875f4a68f2cd7ee2cc135904653c93d4",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/melody_neoforge_1.0.10_MC_1.21.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/melody_neoforge_1.0.10_MC_1.21.jar",
+                                                             "path":  "mods/melody_neoforge_1.0.10_MC_1.21.jar"
                                                          }
                                         },
                                         {
                                             "id":  "mezz_config-1.21.1-neoforge-0.7.1-standalone",
                                             "name":  "mezz_config-1.21.1-neoforge-0.7.1-standalone",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  347249,
                                                              "MD5":  "7952c08d7ac509b4e9a94dc1dd7a8d19",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+                                                             "path":  "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
                                                          }
                                         },
                                         {
                                             "id":  "minevegas-casino-neoforge-1.21.1-1.1.3",
                                             "name":  "minevegas-casino-neoforge-1.21.1-1.1.3",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  27524447,
                                                              "MD5":  "62f8e6e2fd69e22dada4e617f3d70949",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/minevegas-casino-neoforge-1.21.1-1.1.3.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/minevegas-casino-neoforge-1.21.1-1.1.3.jar",
+                                                             "path":  "mods/minevegas-casino-neoforge-1.21.1-1.1.3.jar"
                                                          }
                                         },
                                         {
                                             "id":  "modelfix-1.21-1.10",
                                             "name":  "modelfix-1.21-1.10",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  47035,
                                                              "MD5":  "a1acc6b33742012829d9b1de1ff4a7e7",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/modelfix-1.21-1.10.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/modelfix-1.21-1.10.jar",
+                                                             "path":  "mods/modelfix-1.21-1.10.jar"
                                                          }
                                         },
                                         {
                                             "id":  "modernfix-neoforge-5.28.0-mc1.21.1",
                                             "name":  "modernfix-neoforge-5.28.0-mc1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  643128,
                                                              "MD5":  "d1a7b653f6f8023f75c894ef952acb39",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/modernfix-neoforge-5.28.0-mc1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/modernfix-neoforge-5.28.0-mc1.21.1.jar",
+                                                             "path":  "mods/modernfix-neoforge-5.28.0-mc1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "moonlight-1.21.1-3.9.3-neoforge",
                                             "name":  "moonlight-1.21.1-3.9.3-neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  2394264,
                                                              "MD5":  "70c65745ca86825c3a87af316c4dca65",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/moonlight-1.21.1-3.9.3-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/moonlight-1.21.1-3.9.3-neoforge.jar",
+                                                             "path":  "mods/moonlight-1.21.1-3.9.3-neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "MouseTweaks-neoforge-mc1.21-2.26.1",
                                             "name":  "MouseTweaks-neoforge-mc1.21-2.26.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  73938,
                                                              "MD5":  "4ab6e808a59fdebecfbc92438b85b470",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+                                                             "path":  "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "neoforge-carpet-1.21.1-1.0.8+v251027",
                                             "name":  "neoforge-carpet-1.21.1-1.0.8+v251027",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  1498683,
                                                              "MD5":  "2c2a081f69bc7453d51f27b5d806e64f",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/neoforge-carpet-1.21.1-1.0.8+v251027.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/neoforge-carpet-1.21.1-1.0.8+v251027.jar",
+                                                             "path":  "mods/neoforge-carpet-1.21.1-1.0.8+v251027.jar"
                                                          }
                                         },
                                         {
                                             "id":  "nerb-neoforge-0.6.2-1.21.1",
                                             "name":  "nerb-neoforge-0.6.2-1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  49982,
                                                              "MD5":  "2ba783a3bf4317f238d372d5429f8da7",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/nerb-neoforge-0.6.2-1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/nerb-neoforge-0.6.2-1.21.1.jar",
+                                                             "path":  "mods/nerb-neoforge-0.6.2-1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "netherportalfix-neoforge-1.21.1-21.1.1",
                                             "name":  "netherportalfix-neoforge-1.21.1-21.1.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  211972,
                                                              "MD5":  "a71d460c1d941bad8d7ae2a4dcc2b2fa",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/netherportalfix-neoforge-1.21.1-21.1.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/netherportalfix-neoforge-1.21.1-21.1.1.jar",
+                                                             "path":  "mods/netherportalfix-neoforge-1.21.1-21.1.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "NoChatReports-NEOFORGE-1.21.1-v2.9.1",
                                             "name":  "NoChatReports-NEOFORGE-1.21.1-v2.9.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  306668,
                                                              "MD5":  "07496752e6b64dd33d68cd5166818402",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+                                                             "path":  "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "OctoLib-NEOFORGE-0.6.3.3-1.21",
                                             "name":  "OctoLib-NEOFORGE-0.6.3.3-1.21",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  546125,
                                                              "MD5":  "785fda1e201c6e69578f145c4e653c34",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/OctoLib-NEOFORGE-0.6.3.3-1.21.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/OctoLib-NEOFORGE-0.6.3.3-1.21.jar",
+                                                             "path":  "mods/OctoLib-NEOFORGE-0.6.3.3-1.21.jar"
                                                          }
                                         },
                                         {
                                             "id":  "OptiLeaves-neoforge-1.21.1-2.0.1",
                                             "name":  "OptiLeaves-neoforge-1.21.1-2.0.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  20053,
                                                              "MD5":  "837586401824d90317ab6a4e19b2aead",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/OptiLeaves-neoforge-1.21.1-2.0.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/OptiLeaves-neoforge-1.21.1-2.0.1.jar",
+                                                             "path":  "mods/OptiLeaves-neoforge-1.21.1-2.0.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "packetfixer-3.3.1-1.20.5-1.21.X-merged",
                                             "name":  "packetfixer-3.3.1-1.20.5-1.21.X-merged",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  46623,
                                                              "MD5":  "8f22fb065079340a72ae5ce0da12efcb",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+                                                             "path":  "mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar"
                                                          }
                                         },
                                         {
                                             "id":  "particle_core-0.3.3+1.21+neoforge",
                                             "name":  "particle_core-0.3.3+1.21+neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  138375,
                                                              "MD5":  "50d18b159cdda24351ed935aa60bd6ae",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/particle_core-0.3.3+1.21+neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/particle_core-0.3.3+1.21+neoforge.jar",
+                                                             "path":  "mods/particle_core-0.3.3+1.21+neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "Placebo-1.21.1-9.9.4",
                                             "name":  "Placebo-1.21.1-9.9.4",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  326063,
                                                              "MD5":  "aa28b32050534747dab7fa167e443c1a",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Placebo-1.21.1-9.9.4.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Placebo-1.21.1-9.9.4.jar",
+                                                             "path":  "mods/Placebo-1.21.1-9.9.4.jar"
                                                          }
                                         },
                                         {
                                             "id":  "pochideath-1.0.0-neoforge-1.21.1",
                                             "name":  "pochideath-1.0.0-neoforge-1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  4566639,
                                                              "MD5":  "ddb8e31e5d49c25bd4b8dd433040543a",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/pochideath-1.0.0-neoforge-1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/pochideath-1.0.0-neoforge-1.21.1.jar",
+                                                             "path":  "mods/pochideath-1.0.0-neoforge-1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "prickle-neoforge-1.21.1-21.1.11",
                                             "name":  "prickle-neoforge-1.21.1-21.1.11",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  84812,
                                                              "MD5":  "533c154fb306cd8043564ee1533873ce",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/prickle-neoforge-1.21.1-21.1.11.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/prickle-neoforge-1.21.1-21.1.11.jar",
+                                                             "path":  "mods/prickle-neoforge-1.21.1-21.1.11.jar"
                                                          }
                                         },
                                         {
                                             "id":  "resourcefulconfig-neoforge-1.21-3.0.11",
                                             "name":  "resourcefulconfig-neoforge-1.21-3.0.11",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  341009,
                                                              "MD5":  "84ff2805a591b10d22b7e0c69b44246c",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/resourcefulconfig-neoforge-1.21-3.0.11.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+                                                             "path":  "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar"
                                                          }
                                         },
                                         {
                                             "id":  "resourcefullib-neoforge-1.21-3.0.12",
                                             "name":  "resourcefullib-neoforge-1.21-3.0.12",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  484332,
                                                              "MD5":  "32da88903167d24bb20febeeb2c79225",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/resourcefullib-neoforge-1.21-3.0.12.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+                                                             "path":  "mods/resourcefullib-neoforge-1.21-3.0.12.jar"
                                                          }
                                         },
                                         {
                                             "id":  "resourcetrimmer-neoforge-1.21.1-21.1.5",
                                             "name":  "resourcetrimmer-neoforge-1.21.1-21.1.5",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  16667,
                                                              "MD5":  "3164f9069f0efd284dfc36acc9d21abf",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/resourcetrimmer-neoforge-1.21.1-21.1.5.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/resourcetrimmer-neoforge-1.21.1-21.1.5.jar",
+                                                             "path":  "mods/resourcetrimmer-neoforge-1.21.1-21.1.5.jar"
                                                          }
                                         },
                                         {
                                             "id":  "rhino-2101.2.7-build.85",
                                             "name":  "rhino-2101.2.7-build.85",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  882075,
                                                              "MD5":  "f5df23fab1aef88b69f67776e0f79904",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/rhino-2101.2.7-build.85.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/rhino-2101.2.7-build.85.jar",
+                                                             "path":  "mods/rhino-2101.2.7-build.85.jar"
                                                          }
                                         },
                                         {
                                             "id":  "Searchables-neoforge-1.21.1-1.0.2",
                                             "name":  "Searchables-neoforge-1.21.1-1.0.2",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  77326,
                                                              "MD5":  "0a0a8665bb4d77e3f8139750cb98d9e4",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Searchables-neoforge-1.21.1-1.0.2.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/Searchables-neoforge-1.21.1-1.0.2.jar",
+                                                             "path":  "mods/Searchables-neoforge-1.21.1-1.0.2.jar"
                                                          }
                                         },
                                         {
                                             "id":  "servercore-neoforge-1.5.19+1.21.1",
                                             "name":  "servercore-neoforge-1.5.19+1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  1462674,
                                                              "MD5":  "4fc82f2fe4ad2f93fcbe07130428101b",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/servercore-neoforge-1.5.19+1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/servercore-neoforge-1.5.19+1.21.1.jar",
+                                                             "path":  "mods/servercore-neoforge-1.5.19+1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "skinlayers3d-neoforge-1.11.4-mc1.21.1",
                                             "name":  "skinlayers3d-neoforge-1.11.4-mc1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  1905514,
                                                              "MD5":  "76f99ddc2ea92e8c67f6338ee922d6a0",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+                                                             "path":  "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "skinrestorer-2.11.1-1.21-neoforge",
                                             "name":  "skinrestorer-2.11.1-1.21-neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  286154,
                                                              "MD5":  "17f313c8384ab67a2090199bf1a5deed",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/skinrestorer-2.11.1-1.21-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/skinrestorer-2.11.1-1.21-neoforge.jar",
+                                                             "path":  "mods/skinrestorer-2.11.1-1.21-neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "skullskinless-neoforge-1.21.1-1.0.0",
                                             "name":  "skullskinless-neoforge-1.21.1-1.0.0",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  6459,
                                                              "MD5":  "9a7b13e85adb9dcf62a31de2db9f9275",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/skullskinless-neoforge-1.21.1-1.0.0.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/skullskinless-neoforge-1.21.1-1.0.0.jar",
+                                                             "path":  "mods/skullskinless-neoforge-1.21.1-1.0.0.jar"
                                                          }
                                         },
                                         {
                                             "id":  "smoothchunk-1.21-4.4",
                                             "name":  "smoothchunk-1.21-4.4",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  15747,
                                                              "MD5":  "241918edc20ad94f530aa9668557d299",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/smoothchunk-1.21-4.4.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/smoothchunk-1.21-4.4.jar",
+                                                             "path":  "mods/smoothchunk-1.21-4.4.jar"
                                                          }
                                         },
                                         {
                                             "id":  "sodium-extra-neoforge-0.9.5+mc1.21.1",
                                             "name":  "sodium-extra-neoforge-0.9.5+mc1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  483373,
                                                              "MD5":  "234f34e7c863e4e95ef802910ae0d055",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+                                                             "path":  "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "sodium-neoforge-0.8.13+mc1.21.1",
                                             "name":  "sodium-neoforge-0.8.13+mc1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  1292934,
                                                              "MD5":  "c2bc7287841c29e25ce553baae1700a0",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+                                                             "path":  "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "sophisticatedbackpacks-1.21.1-3.26.24.2269",
                                             "name":  "sophisticatedbackpacks-1.21.1-3.26.24.2269",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  1375359,
                                                              "MD5":  "6b98fc16c75549aa956617fe0d2f995a",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sophisticatedbackpacks-1.21.1-3.26.24.2269.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sophisticatedbackpacks-1.21.1-3.26.24.2269.jar",
+                                                             "path":  "mods/sophisticatedbackpacks-1.21.1-3.26.24.2269.jar"
                                                          }
                                         },
                                         {
                                             "id":  "sophisticatedcore-1.21.1-1.5.45.2513",
                                             "name":  "sophisticatedcore-1.21.1-1.5.45.2513",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  1881267,
                                                              "MD5":  "165abb5e4d5f6be450c7f61b00e41487",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sophisticatedcore-1.21.1-1.5.45.2513.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sophisticatedcore-1.21.1-1.5.45.2513.jar",
+                                                             "path":  "mods/sophisticatedcore-1.21.1-1.5.45.2513.jar"
                                                          }
                                         },
                                         {
                                             "id":  "sound-physics-remastered-neoforge-1.21.1-1.5.2",
                                             "name":  "sound-physics-remastered-neoforge-1.21.1-1.5.2",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  204230,
                                                              "MD5":  "af2936b9dfe712ac7152011b709f9d99",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+                                                             "path":  "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar"
                                                          }
                                         },
                                         {
                                             "id":  "spark-1.10.124-neoforge",
                                             "name":  "spark-1.10.124-neoforge",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  3642581,
                                                              "MD5":  "a61dd250e618f8fd62fc6b0943831c50",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/spark-1.10.124-neoforge.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/spark-1.10.124-neoforge.jar",
+                                                             "path":  "mods/spark-1.10.124-neoforge.jar"
                                                          }
                                         },
                                         {
                                             "id":  "supermartijn642corelib-1.1.26b-neoforge-mc1.21",
                                             "name":  "supermartijn642corelib-1.1.26b-neoforge-mc1.21",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  593501,
                                                              "MD5":  "551350c9cf4efaa11700be1469559feb",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
+                                                             "path":  "mods/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar"
                                                          }
                                         },
                                         {
                                             "id":  "TerraBlender-neoforge-1.21.1-4.1.0.8",
                                             "name":  "TerraBlender-neoforge-1.21.1-4.1.0.8",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  120364,
                                                              "MD5":  "9510cef4ca24d7f6bc3144dbf6693f7d",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+                                                             "path":  "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
                                                          }
                                         },
                                         {
                                             "id":  "tickstabilizer-mc1.21.1-neoforge-1.0.3",
                                             "name":  "tickstabilizer-mc1.21.1-neoforge-1.0.3",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  13753,
                                                              "MD5":  "3bf891832ad9173d8cbc4a2031a9e847",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/tickstabilizer-mc1.21.1-neoforge-1.0.3.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/tickstabilizer-mc1.21.1-neoforge-1.0.3.jar",
+                                                             "path":  "mods/tickstabilizer-mc1.21.1-neoforge-1.0.3.jar"
                                                          }
                                         },
                                         {
                                             "id":  "voicechat-neoforge-1.21.1-2.6.22",
                                             "name":  "voicechat-neoforge-1.21.1-2.6.22",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  4918442,
                                                              "MD5":  "f2c1f0eb15d2fb2a8cf8a0040282df51",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/voicechat-neoforge-1.21.1-2.6.22.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/voicechat-neoforge-1.21.1-2.6.22.jar",
+                                                             "path":  "mods/voicechat-neoforge-1.21.1-2.6.22.jar"
                                                          }
                                         },
                                         {
                                             "id":  "voice-physics-forge-neoforge-2.12.7-mc1.16.5-26.x",
                                             "name":  "voice-physics-forge-neoforge-2.12.7-mc1.16.5-26.x",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  4851037,
                                                              "MD5":  "ab9b2ac048e01117f3e3d6657a4eca4a",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/voice-physics-forge-neoforge-2.12.7-mc1.16.5-26.x.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/voice-physics-forge-neoforge-2.12.7-mc1.16.5-26.x.jar",
+                                                             "path":  "mods/voice-physics-forge-neoforge-2.12.7-mc1.16.5-26.x.jar"
                                                          }
                                         },
                                         {
                                             "id":  "vss-0.2.12-neoforge-1.21.1",
                                             "name":  "vss-0.2.12-neoforge-1.21.1",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  707484,
                                                              "MD5":  "107690191eff4efd2c1d2edd134e2c7d",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/vss-0.2.12-neoforge-1.21.1.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/vss-0.2.12-neoforge-1.21.1.jar",
+                                                             "path":  "mods/vss-0.2.12-neoforge-1.21.1.jar"
                                                          }
                                         },
                                         {
                                             "id":  "watut-neoforge-1.21.0-1.2.7",
                                             "name":  "watut-neoforge-1.21.0-1.2.7",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  432269,
                                                              "MD5":  "31cfc24b7997dbf6ed84cd844de37d7d",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/watut-neoforge-1.21.0-1.2.7.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/watut-neoforge-1.21.0-1.2.7.jar",
+                                                             "path":  "mods/watut-neoforge-1.21.0-1.2.7.jar"
                                                          }
                                         },
                                         {
                                             "id":  "worldedit-mod-7.3.8",
                                             "name":  "worldedit-mod-7.3.8",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  6222854,
                                                              "MD5":  "f5d6f09ca5c4b1958780d01a099b779d",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/worldedit-mod-7.3.8.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/worldedit-mod-7.3.8.jar",
+                                                             "path":  "mods/worldedit-mod-7.3.8.jar"
                                                          }
                                         },
                                         {
                                             "id":  "xp_stream-neoforge-1.21.1-1.1.4",
                                             "name":  "xp_stream-neoforge-1.21.1-1.1.4",
-                                            "type":  "ForgeMod",
+                                            "type":  "File",
                                             "artifact":  {
                                                              "size":  10457,
                                                              "MD5":  "e5d5ddd67e56d06d369a949af848f186",
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/xp_stream-neoforge-1.21.1-1.1.4.jar"
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/xp_stream-neoforge-1.21.1-1.1.4.jar",
+                                                             "path":  "mods/xp_stream-neoforge-1.21.1-1.1.4.jar"
                                                          }
                                         }
                                     ]
