@@ -5154,6 +5154,149 @@
                                                              "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/xp_stream-neoforge-1.21.1-1.1.4.jar",
                                                              "path":  "mods/xp_stream-neoforge-1.21.1-1.1.4.jar"
                                                          }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-am-final.mdl",
+                                            "name":  "final.mdl",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  16098256,
+                                                             "MD5":  "c79c5d65c96d10493004e4c335cd31fe",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/am/final.mdl",
+                                                             "path":  "config/pochideath/vosk-model-es/am/final.mdl"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-conf-mfcc.conf",
+                                            "name":  "mfcc.conf",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  155,
+                                                             "MD5":  "9285a18066d38cd5e6251408486c0d9a",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/conf/mfcc.conf",
+                                                             "path":  "config/pochideath/vosk-model-es/conf/mfcc.conf"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-conf-model.conf",
+                                            "name":  "model.conf",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  289,
+                                                             "MD5":  "0e6ed222139d860ff4c73d97c012721b",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/conf/model.conf",
+                                                             "path":  "config/pochideath/vosk-model-es/conf/model.conf"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-graph-disambig_tid.int",
+                                            "name":  "disambig_tid.int",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  50,
+                                                             "MD5":  "eb4d18c995609c5a231a1ed5622b7623",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/graph/disambig_tid.int",
+                                                             "path":  "config/pochideath/vosk-model-es/graph/disambig_tid.int"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-graph-Gr.fst",
+                                            "name":  "Gr.fst",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  21818215,
+                                                             "MD5":  "a8366edc7730091b81d60823d7e93d72",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/graph/Gr.fst",
+                                                             "path":  "config/pochideath/vosk-model-es/graph/Gr.fst"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-graph-HCLr.fst",
+                                            "name":  "HCLr.fst",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  12226498,
+                                                             "MD5":  "94bcc9f9cfa39cf8a183dcc1601c5145",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/graph/HCLr.fst",
+                                                             "path":  "config/pochideath/vosk-model-es/graph/HCLr.fst"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-graph-phones-word_boundary.int",
+                                            "name":  "word_boundary.int",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  1131,
+                                                             "MD5":  "10b62a2d383c62a56dc5135744143ab2",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/graph/phones/word_boundary.int",
+                                                             "path":  "config/pochideath/vosk-model-es/graph/phones/word_boundary.int"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-ivector-final.dubm",
+                                            "name":  "final.dubm",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  168048,
+                                                             "MD5":  "f7fc8f9a633beadc4a5026d9e06b4329",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/ivector/final.dubm",
+                                                             "path":  "config/pochideath/vosk-model-es/ivector/final.dubm"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-ivector-final.ie",
+                                            "name":  "final.ie",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  9927287,
+                                                             "MD5":  "cb6271b913af83c98284a01056f4c4a7",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/ivector/final.ie",
+                                                             "path":  "config/pochideath/vosk-model-es/ivector/final.ie"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-ivector-final.mat",
+                                            "name":  "final.mat",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  44975,
+                                                             "MD5":  "87e95bacee9bf34b8e61bc9b1f1f97ad",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/ivector/final.mat",
+                                                             "path":  "config/pochideath/vosk-model-es/ivector/final.mat"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-ivector-global_cmvn.stats",
+                                            "name":  "global_cmvn.stats",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  1081,
+                                                             "MD5":  "8688932abd4530192a49303e26fb8eec",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/ivector/global_cmvn.stats",
+                                                             "path":  "config/pochideath/vosk-model-es/ivector/global_cmvn.stats"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-ivector-online_cmvn.conf",
+                                            "name":  "online_cmvn.conf",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  95,
+                                                             "MD5":  "505902d4fef41ea2f8f4964baec79084",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/ivector/online_cmvn.conf",
+                                                             "path":  "config/pochideath/vosk-model-es/ivector/online_cmvn.conf"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "config-pochideath-vosk-model-es-ivector-splice.conf",
+                                            "name":  "splice.conf",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  35,
+                                                             "MD5":  "f613ff1ed9f7df0db164adf15caac381",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/pochideath/vosk-model-es/ivector/splice.conf",
+                                                             "path":  "config/pochideath/vosk-model-es/ivector/splice.conf"
+                                                         }
                                         }
                                     ]
                     }
