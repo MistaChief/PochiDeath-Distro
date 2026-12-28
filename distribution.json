@@ -5156,6 +5156,17 @@
                                                          }
                                         },
                                         {
+                                            "id":  "yawp-1.21.1-neoforge-0.6.3-beta4",
+                                            "name":  "yawp-1.21.1-neoforge-0.6.3-beta4",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  724040,
+                                                             "MD5":  "8acb414bf5bfeda0b3bd650bcb145064",
+                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/yawp-1.21.1-neoforge-0.6.3-beta4.jar",
+                                                             "path":  "mods/yawp-1.21.1-neoforge-0.6.3-beta4.jar"
+                                                         }
+                                        },
+                                        {
                                             "id":  "config-pochideath-vosk-model-es-am-final.mdl",
                                             "name":  "final.mdl",
                                             "type":  "File",
