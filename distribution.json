@@ -3935,6 +3935,39 @@
                                                          }
                                         },
                                         {
+                                            "id":  "forgified-fabric-api-0.116.15+2.3.6+1.21.1",
+                                            "name":  "forgified-fabric-api-0.116.15+2.3.6+1.21.1",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  5612888,
+                                                             "MD5":  "4b698a05cf4058f877faf6ccf6665705",
+                                                             "url":  "https://cdn.modrinth.com/data/Aqlf1Shp/versions/C4eskNuR/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
+                                                             "path":  "./mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "roxy-1.21.1-NeoForge-0.5.1",
+                                            "name":  "roxy-1.21.1-NeoForge-0.5.1",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  6420300,
+                                                             "MD5":  "3f62cd93887970a39cd2451a0ba77821",
+                                                             "url":  "https://cdn.modrinth.com/data/Ap78bKTp/versions/SQcEe4E5/roxy-1.21.1-NeoForge-0.5.1.jar",
+                                                             "path":  "./mods/roxy-1.21.1-NeoForge-0.5.1.jar"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "voxy-0.2.16-beta+1.21.11",
+                                            "name":  "voxy-0.2.16-beta+1.21.11",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  12620254,
+                                                             "MD5":  "7041df16e2902f444316a4f932d74979",
+                                                             "url":  "https://cdn.modrinth.com/data/fxxUqruK/versions/H3w2nVdU/voxy-0.2.16-beta%2B1.21.11.jar",
+                                                             "path":  "./mods/voxy-0.2.16-beta+1.21.11.jar"
+                                                         }
+                                        },
+                                        {
                                             "id":  "adaptive_performance_tweaks-neoforge-1.21.1-12.10.0",
                                             "name":  "adaptive_performance_tweaks-neoforge-1.21.1-12.10.0",
                                             "type":  "File",
