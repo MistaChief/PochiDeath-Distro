@@ -1680,17 +1680,6 @@
                                                          }
                                         },
                                         {
-                                            "id":  "journeymap-server.toml",
-                                            "name":  "journeymap-server.toml",
-                                            "type":  "File",
-                                            "artifact":  {
-                                                             "size":  550,
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/journeymap-server.toml",
-                                                             "MD5":  "84dcc81ca8a4926e479104038e7184ba",
-                                                             "path":  "config/journeymap-server.toml"
-                                                         }
-                                        },
-                                        {
                                             "id":  "de_de.local",
                                             "name":  "de_de.local",
                                             "type":  "File",
@@ -1743,17 +1732,6 @@
                                                              "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/krypton_fnp.yaml",
                                                              "MD5":  "d5fd9cdbf06e504e62e2dc7eaf5c4bc3",
                                                              "path":  "config/krypton_fnp.yaml"
-                                                         }
-                                        },
-                                        {
-                                            "id":  "kubejsjourneymap-client.toml",
-                                            "name":  "kubejsjourneymap-client.toml",
-                                            "type":  "File",
-                                            "artifact":  {
-                                                             "size":  183,
-                                                             "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/config/kubejsjourneymap-client.toml",
-                                                             "MD5":  "f7ec5c432d3c93d30dc4c6f0c51fcc19",
-                                                             "path":  "config/kubejsjourneymap-client.toml"
                                                          }
                                         },
                                         {
@@ -4599,8 +4577,8 @@
                                             "name":  "journeymap-neoforge-1.21.1-6.0.10",
                                             "type":  "File",
                                             "artifact":  {
-                                                             "size":  4329146,
-                                                             "MD5":  "1e4c1cc248d387b62b282f8e7caf4875",
+                                                             "size":  445,
+                                                             "MD5":  "507f94fc813ef58b50923cf37d67b18a",
                                                              "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/journeymap-neoforge-1.21.1-6.0.10.jar",
                                                              "path":  "mods/journeymap-neoforge-1.21.1-6.0.10.jar"
                                                          }
@@ -4665,8 +4643,8 @@
                                             "name":  "kubejsjourneymap-1.0.0",
                                             "type":  "File",
                                             "artifact":  {
-                                                             "size":  9238,
-                                                             "MD5":  "056479a36752cd6bc5a39d9b227db72b",
+                                                             "size":  451,
+                                                             "MD5":  "5169d72f3b8d813fe3682067573fc660",
                                                              "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/kubejsjourneymap-1.0.0.jar",
                                                              "path":  "mods/kubejsjourneymap-1.0.0.jar"
                                                          }
@@ -4907,8 +4885,8 @@
                                             "name":  "pochideath-1.0.0-neoforge-1.21.1",
                                             "type":  "File",
                                             "artifact":  {
-                                                             "size":  39051412,
-                                                             "MD5":  "4dabd4619546930ec8b21d890255b2c5",
+                                                             "size":  39265613,
+                                                             "MD5":  "7701c29efea2d35f5ba8150caa114c5b",
                                                              "url":  "https://mistachief.github.io/PochiDeath-Distro/servers/pochideath-1.21.1/files/mods/pochideath-1.0.0-neoforge-1.21.1.jar",
                                                              "path":  "mods/pochideath-1.0.0-neoforge-1.21.1.jar"
                                                          }
